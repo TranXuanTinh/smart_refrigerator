@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/SmartFridge/Main.qml</file>
+        <file>qml/SmartFridge/Theme.qml</file>
+        <file>qml/SmartFridge/Components/TemperatureGauge.qml</file>
+        <file>qml/SmartFridge/Components/GlowButton.qml</file>
+        <file>qml/SmartFridge/Components/StatusPill.qml</file>
+        <file>qml/SmartFridge/Panels/FaultBanner.qml</file>
+        <file>qml/SmartFridge/Panels/CompartmentPanel.qml</file>
+        <file>qml/SmartFridge/Panels/ActuatorPanel.qml</file>
+        <file>qml/SmartFridge/Panels/SimControlPanel.qml</file>
+    </qresource>
+</RCC>

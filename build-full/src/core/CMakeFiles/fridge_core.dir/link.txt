@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfridge_core.a CMakeFiles/fridge_core.dir/src/bsw/EventQueue.cpp.o CMakeFiles/fridge_core.dir/src/bsw/ActiveObject.cpp.o CMakeFiles/fridge_core.dir/src/bsw/TimerService.cpp.o CMakeFiles/fridge_core.dir/src/bsw/NtcConverter.cpp.o CMakeFiles/fridge_core.dir/src/bsw/FaultManager.cpp.o CMakeFiles/fridge_core.dir/src/app/RefrigeratorHsm.cpp.o
+/usr/bin/ranlib libfridge_core.a

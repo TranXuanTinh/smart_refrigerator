@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfridge_services.a CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o
+/usr/bin/ranlib libfridge_services.a

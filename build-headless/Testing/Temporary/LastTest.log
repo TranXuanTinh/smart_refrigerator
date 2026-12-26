@@ -1,0 +1,678 @@
+Start testing: Dec 25 09:25 +07
+----------------------------------------------------------
+1/25 Testing: NtcConverterTest.MidScaleCorrespondsTo25C
+1/25 Test: NtcConverterTest.MidScaleCorrespondsTo25C
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=NtcConverterTest.MidScaleCorrespondsTo25C" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"NtcConverterTest.MidScaleCorrespondsTo25C" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = NtcConverterTest.MidScaleCorrespondsTo25C
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NtcConverterTest
+[ RUN      ] NtcConverterTest.MidScaleCorrespondsTo25C
+[       OK ] NtcConverterTest.MidScaleCorrespondsTo25C (0 ms)
+[----------] 1 test from NtcConverterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"NtcConverterTest.MidScaleCorrespondsTo25C" end time: Dec 25 09:25 +07
+"NtcConverterTest.MidScaleCorrespondsTo25C" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/25 Testing: NtcConverterTest.RoundTripAcrossOperatingRange
+2/25 Test: NtcConverterTest.RoundTripAcrossOperatingRange
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=NtcConverterTest.RoundTripAcrossOperatingRange" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"NtcConverterTest.RoundTripAcrossOperatingRange" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = NtcConverterTest.RoundTripAcrossOperatingRange
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NtcConverterTest
+[ RUN      ] NtcConverterTest.RoundTripAcrossOperatingRange
+[       OK ] NtcConverterTest.RoundTripAcrossOperatingRange (0 ms)
+[----------] 1 test from NtcConverterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"NtcConverterTest.RoundTripAcrossOperatingRange" end time: Dec 25 09:25 +07
+"NtcConverterTest.RoundTripAcrossOperatingRange" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/25 Testing: NtcConverterTest.MonotonicInverseRelationshipWithAdc
+3/25 Test: NtcConverterTest.MonotonicInverseRelationshipWithAdc
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=NtcConverterTest.MonotonicInverseRelationshipWithAdc" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"NtcConverterTest.MonotonicInverseRelationshipWithAdc" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = NtcConverterTest.MonotonicInverseRelationshipWithAdc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NtcConverterTest
+[ RUN      ] NtcConverterTest.MonotonicInverseRelationshipWithAdc
+[       OK ] NtcConverterTest.MonotonicInverseRelationshipWithAdc (0 ms)
+[----------] 1 test from NtcConverterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"NtcConverterTest.MonotonicInverseRelationshipWithAdc" end time: Dec 25 09:25 +07
+"NtcConverterTest.MonotonicInverseRelationshipWithAdc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/25 Testing: NtcConverterTest.DetectsShortToGndBoundary
+4/25 Test: NtcConverterTest.DetectsShortToGndBoundary
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=NtcConverterTest.DetectsShortToGndBoundary" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"NtcConverterTest.DetectsShortToGndBoundary" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = NtcConverterTest.DetectsShortToGndBoundary
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NtcConverterTest
+[ RUN      ] NtcConverterTest.DetectsShortToGndBoundary
+[       OK ] NtcConverterTest.DetectsShortToGndBoundary (0 ms)
+[----------] 1 test from NtcConverterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"NtcConverterTest.DetectsShortToGndBoundary" end time: Dec 25 09:25 +07
+"NtcConverterTest.DetectsShortToGndBoundary" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/25 Testing: NtcConverterTest.DetectsOpenCircuitBoundary
+5/25 Test: NtcConverterTest.DetectsOpenCircuitBoundary
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=NtcConverterTest.DetectsOpenCircuitBoundary" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"NtcConverterTest.DetectsOpenCircuitBoundary" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = NtcConverterTest.DetectsOpenCircuitBoundary
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NtcConverterTest
+[ RUN      ] NtcConverterTest.DetectsOpenCircuitBoundary
+[       OK ] NtcConverterTest.DetectsOpenCircuitBoundary (0 ms)
+[----------] 1 test from NtcConverterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"NtcConverterTest.DetectsOpenCircuitBoundary" end time: Dec 25 09:25 +07
+"NtcConverterTest.DetectsOpenCircuitBoundary" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/25 Testing: EventQueueTest.PreservesFifoOrdering
+6/25 Test: EventQueueTest.PreservesFifoOrdering
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=EventQueueTest.PreservesFifoOrdering" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"EventQueueTest.PreservesFifoOrdering" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = EventQueueTest.PreservesFifoOrdering
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from EventQueueTest
+[ RUN      ] EventQueueTest.PreservesFifoOrdering
+[       OK ] EventQueueTest.PreservesFifoOrdering (0 ms)
+[----------] 1 test from EventQueueTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"EventQueueTest.PreservesFifoOrdering" end time: Dec 25 09:25 +07
+"EventQueueTest.PreservesFifoOrdering" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/25 Testing: EventQueueTest.DropsEventsWhenBoundedCapacityReached
+7/25 Test: EventQueueTest.DropsEventsWhenBoundedCapacityReached
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=EventQueueTest.DropsEventsWhenBoundedCapacityReached" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"EventQueueTest.DropsEventsWhenBoundedCapacityReached" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = EventQueueTest.DropsEventsWhenBoundedCapacityReached
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from EventQueueTest
+[ RUN      ] EventQueueTest.DropsEventsWhenBoundedCapacityReached
+[       OK ] EventQueueTest.DropsEventsWhenBoundedCapacityReached (0 ms)
+[----------] 1 test from EventQueueTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"EventQueueTest.DropsEventsWhenBoundedCapacityReached" end time: Dec 25 09:25 +07
+"EventQueueTest.DropsEventsWhenBoundedCapacityReached" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/25 Testing: EventQueueTest.CloseUnblocksWaitingConsumer
+8/25 Test: EventQueueTest.CloseUnblocksWaitingConsumer
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=EventQueueTest.CloseUnblocksWaitingConsumer" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"EventQueueTest.CloseUnblocksWaitingConsumer" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = EventQueueTest.CloseUnblocksWaitingConsumer
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from EventQueueTest
+[ RUN      ] EventQueueTest.CloseUnblocksWaitingConsumer
+[       OK ] EventQueueTest.CloseUnblocksWaitingConsumer (10 ms)
+[----------] 1 test from EventQueueTest (10 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (10 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"EventQueueTest.CloseUnblocksWaitingConsumer" end time: Dec 25 09:25 +07
+"EventQueueTest.CloseUnblocksWaitingConsumer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/25 Testing: TimerServiceTest.OneShotFiresOnceAndTracksRemainingMs
+9/25 Test: TimerServiceTest.OneShotFiresOnceAndTracksRemainingMs
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=TimerServiceTest.OneShotFiresOnceAndTracksRemainingMs" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"TimerServiceTest.OneShotFiresOnceAndTracksRemainingMs" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = TimerServiceTest.OneShotFiresOnceAndTracksRemainingMs
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TimerServiceTest
+[ RUN      ] TimerServiceTest.OneShotFiresOnceAndTracksRemainingMs
+[       OK ] TimerServiceTest.OneShotFiresOnceAndTracksRemainingMs (0 ms)
+[----------] 1 test from TimerServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"TimerServiceTest.OneShotFiresOnceAndTracksRemainingMs" end time: Dec 25 09:25 +07
+"TimerServiceTest.OneShotFiresOnceAndTracksRemainingMs" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/25 Testing: TimerServiceTest.CancelPreventsExpiryAndPeriodicRepeats
+10/25 Test: TimerServiceTest.CancelPreventsExpiryAndPeriodicRepeats
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=TimerServiceTest.CancelPreventsExpiryAndPeriodicRepeats" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"TimerServiceTest.CancelPreventsExpiryAndPeriodicRepeats" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = TimerServiceTest.CancelPreventsExpiryAndPeriodicRepeats
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TimerServiceTest
+[ RUN      ] TimerServiceTest.CancelPreventsExpiryAndPeriodicRepeats
+[       OK ] TimerServiceTest.CancelPreventsExpiryAndPeriodicRepeats (0 ms)
+[----------] 1 test from TimerServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TimerServiceTest.CancelPreventsExpiryAndPeriodicRepeats" end time: Dec 25 09:25 +07
+"TimerServiceTest.CancelPreventsExpiryAndPeriodicRepeats" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/25 Testing: ActiveObjectTest.DispatchesPostedEventsOnDedicatedThread
+11/25 Test: ActiveObjectTest.DispatchesPostedEventsOnDedicatedThread
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=ActiveObjectTest.DispatchesPostedEventsOnDedicatedThread" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"ActiveObjectTest.DispatchesPostedEventsOnDedicatedThread" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = ActiveObjectTest.DispatchesPostedEventsOnDedicatedThread
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ActiveObjectTest
+[ RUN      ] ActiveObjectTest.DispatchesPostedEventsOnDedicatedThread
+[       OK ] ActiveObjectTest.DispatchesPostedEventsOnDedicatedThread (5 ms)
+[----------] 1 test from ActiveObjectTest (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ActiveObjectTest.DispatchesPostedEventsOnDedicatedThread" end time: Dec 25 09:25 +07
+"ActiveObjectTest.DispatchesPostedEventsOnDedicatedThread" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/25 Testing: FaultManagerTest.DebouncesTransientSensorGlitches
+12/25 Test: FaultManagerTest.DebouncesTransientSensorGlitches
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=FaultManagerTest.DebouncesTransientSensorGlitches" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"FaultManagerTest.DebouncesTransientSensorGlitches" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = FaultManagerTest.DebouncesTransientSensorGlitches
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FaultManagerTest
+[ RUN      ] FaultManagerTest.DebouncesTransientSensorGlitches
+[       OK ] FaultManagerTest.DebouncesTransientSensorGlitches (0 ms)
+[----------] 1 test from FaultManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FaultManagerTest.DebouncesTransientSensorGlitches" end time: Dec 25 09:25 +07
+"FaultManagerTest.DebouncesTransientSensorGlitches" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/25 Testing: FaultManagerTest.EvapFaultIsNotCritical
+13/25 Test: FaultManagerTest.EvapFaultIsNotCritical
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=FaultManagerTest.EvapFaultIsNotCritical" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"FaultManagerTest.EvapFaultIsNotCritical" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = FaultManagerTest.EvapFaultIsNotCritical
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FaultManagerTest
+[ RUN      ] FaultManagerTest.EvapFaultIsNotCritical
+[       OK ] FaultManagerTest.EvapFaultIsNotCritical (0 ms)
+[----------] 1 test from FaultManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FaultManagerTest.EvapFaultIsNotCritical" end time: Dec 25 09:25 +07
+"FaultManagerTest.EvapFaultIsNotCritical" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/25 Testing: FaultManagerTest.OverTempRespectsGracePeriodAndDefrostSuppression
+14/25 Test: FaultManagerTest.OverTempRespectsGracePeriodAndDefrostSuppression
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=FaultManagerTest.OverTempRespectsGracePeriodAndDefrostSuppression" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"FaultManagerTest.OverTempRespectsGracePeriodAndDefrostSuppression" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = FaultManagerTest.OverTempRespectsGracePeriodAndDefrostSuppression
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FaultManagerTest
+[ RUN      ] FaultManagerTest.OverTempRespectsGracePeriodAndDefrostSuppression
+[       OK ] FaultManagerTest.OverTempRespectsGracePeriodAndDefrostSuppression (0 ms)
+[----------] 1 test from FaultManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FaultManagerTest.OverTempRespectsGracePeriodAndDefrostSuppression" end time: Dec 25 09:25 +07
+"FaultManagerTest.OverTempRespectsGracePeriodAndDefrostSuppression" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/25 Testing: RefrigeratorHsmTest.NormalCoolingHysteresisAndDeadband
+15/25 Test: RefrigeratorHsmTest.NormalCoolingHysteresisAndDeadband
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=RefrigeratorHsmTest.NormalCoolingHysteresisAndDeadband" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"RefrigeratorHsmTest.NormalCoolingHysteresisAndDeadband" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = RefrigeratorHsmTest.NormalCoolingHysteresisAndDeadband
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RefrigeratorHsmTest
+[ RUN      ] RefrigeratorHsmTest.NormalCoolingHysteresisAndDeadband
+[       OK ] RefrigeratorHsmTest.NormalCoolingHysteresisAndDeadband (0 ms)
+[----------] 1 test from RefrigeratorHsmTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RefrigeratorHsmTest.NormalCoolingHysteresisAndDeadband" end time: Dec 25 09:25 +07
+"RefrigeratorHsmTest.NormalCoolingHysteresisAndDeadband" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/25 Testing: RefrigeratorHsmTest.CompressorAntiShortCycleBlocksImmediateRestart
+16/25 Test: RefrigeratorHsmTest.CompressorAntiShortCycleBlocksImmediateRestart
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=RefrigeratorHsmTest.CompressorAntiShortCycleBlocksImmediateRestart" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"RefrigeratorHsmTest.CompressorAntiShortCycleBlocksImmediateRestart" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = RefrigeratorHsmTest.CompressorAntiShortCycleBlocksImmediateRestart
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RefrigeratorHsmTest
+[ RUN      ] RefrigeratorHsmTest.CompressorAntiShortCycleBlocksImmediateRestart
+[       OK ] RefrigeratorHsmTest.CompressorAntiShortCycleBlocksImmediateRestart (0 ms)
+[----------] 1 test from RefrigeratorHsmTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RefrigeratorHsmTest.CompressorAntiShortCycleBlocksImmediateRestart" end time: Dec 25 09:25 +07
+"RefrigeratorHsmTest.CompressorAntiShortCycleBlocksImmediateRestart" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/25 Testing: RefrigeratorHsmTest.MinimumCompressorOnTimePreventsChatter
+17/25 Test: RefrigeratorHsmTest.MinimumCompressorOnTimePreventsChatter
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=RefrigeratorHsmTest.MinimumCompressorOnTimePreventsChatter" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"RefrigeratorHsmTest.MinimumCompressorOnTimePreventsChatter" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = RefrigeratorHsmTest.MinimumCompressorOnTimePreventsChatter
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RefrigeratorHsmTest
+[ RUN      ] RefrigeratorHsmTest.MinimumCompressorOnTimePreventsChatter
+[       OK ] RefrigeratorHsmTest.MinimumCompressorOnTimePreventsChatter (0 ms)
+[----------] 1 test from RefrigeratorHsmTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RefrigeratorHsmTest.MinimumCompressorOnTimePreventsChatter" end time: Dec 25 09:25 +07
+"RefrigeratorHsmTest.MinimumCompressorOnTimePreventsChatter" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/25 Testing: RefrigeratorHsmTest.EcoModeUsesEnergySavingSetpoints
+18/25 Test: RefrigeratorHsmTest.EcoModeUsesEnergySavingSetpoints
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=RefrigeratorHsmTest.EcoModeUsesEnergySavingSetpoints" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"RefrigeratorHsmTest.EcoModeUsesEnergySavingSetpoints" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = RefrigeratorHsmTest.EcoModeUsesEnergySavingSetpoints
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RefrigeratorHsmTest
+[ RUN      ] RefrigeratorHsmTest.EcoModeUsesEnergySavingSetpoints
+[       OK ] RefrigeratorHsmTest.EcoModeUsesEnergySavingSetpoints (0 ms)
+[----------] 1 test from RefrigeratorHsmTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RefrigeratorHsmTest.EcoModeUsesEnergySavingSetpoints" end time: Dec 25 09:25 +07
+"RefrigeratorHsmTest.EcoModeUsesEnergySavingSetpoints" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/25 Testing: RefrigeratorHsmTest.SuperFreezeHonorsSafetyFloorAndRestoresPreviousMode
+19/25 Test: RefrigeratorHsmTest.SuperFreezeHonorsSafetyFloorAndRestoresPreviousMode
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=RefrigeratorHsmTest.SuperFreezeHonorsSafetyFloorAndRestoresPreviousMode" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"RefrigeratorHsmTest.SuperFreezeHonorsSafetyFloorAndRestoresPreviousMode" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = RefrigeratorHsmTest.SuperFreezeHonorsSafetyFloorAndRestoresPreviousMode
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RefrigeratorHsmTest
+[ RUN      ] RefrigeratorHsmTest.SuperFreezeHonorsSafetyFloorAndRestoresPreviousMode
+[       OK ] RefrigeratorHsmTest.SuperFreezeHonorsSafetyFloorAndRestoresPreviousMode (0 ms)
+[----------] 1 test from RefrigeratorHsmTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"RefrigeratorHsmTest.SuperFreezeHonorsSafetyFloorAndRestoresPreviousMode" end time: Dec 25 09:25 +07
+"RefrigeratorHsmTest.SuperFreezeHonorsSafetyFloorAndRestoresPreviousMode" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/25 Testing: RefrigeratorHsmTest.AutoDefrostTriggeredByRuntimeAndTerminatedByEvapTemp
+20/25 Test: RefrigeratorHsmTest.AutoDefrostTriggeredByRuntimeAndTerminatedByEvapTemp
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=RefrigeratorHsmTest.AutoDefrostTriggeredByRuntimeAndTerminatedByEvapTemp" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"RefrigeratorHsmTest.AutoDefrostTriggeredByRuntimeAndTerminatedByEvapTemp" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = RefrigeratorHsmTest.AutoDefrostTriggeredByRuntimeAndTerminatedByEvapTemp
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RefrigeratorHsmTest
+[ RUN      ] RefrigeratorHsmTest.AutoDefrostTriggeredByRuntimeAndTerminatedByEvapTemp
+[       OK ] RefrigeratorHsmTest.AutoDefrostTriggeredByRuntimeAndTerminatedByEvapTemp (0 ms)
+[----------] 1 test from RefrigeratorHsmTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RefrigeratorHsmTest.AutoDefrostTriggeredByRuntimeAndTerminatedByEvapTemp" end time: Dec 25 09:25 +07
+"RefrigeratorHsmTest.AutoDefrostTriggeredByRuntimeAndTerminatedByEvapTemp" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/25 Testing: RefrigeratorHsmTest.EvapFaultDegradesDefrostToBackupTimeout
+21/25 Test: RefrigeratorHsmTest.EvapFaultDegradesDefrostToBackupTimeout
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=RefrigeratorHsmTest.EvapFaultDegradesDefrostToBackupTimeout" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"RefrigeratorHsmTest.EvapFaultDegradesDefrostToBackupTimeout" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = RefrigeratorHsmTest.EvapFaultDegradesDefrostToBackupTimeout
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RefrigeratorHsmTest
+[ RUN      ] RefrigeratorHsmTest.EvapFaultDegradesDefrostToBackupTimeout
+[       OK ] RefrigeratorHsmTest.EvapFaultDegradesDefrostToBackupTimeout (0 ms)
+[----------] 1 test from RefrigeratorHsmTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RefrigeratorHsmTest.EvapFaultDegradesDefrostToBackupTimeout" end time: Dec 25 09:25 +07
+"RefrigeratorHsmTest.EvapFaultDegradesDefrostToBackupTimeout" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/25 Testing: RefrigeratorHsmTest.DoorOpenPausesFanAndTriggersBuzzerAfter60Seconds
+22/25 Test: RefrigeratorHsmTest.DoorOpenPausesFanAndTriggersBuzzerAfter60Seconds
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=RefrigeratorHsmTest.DoorOpenPausesFanAndTriggersBuzzerAfter60Seconds" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"RefrigeratorHsmTest.DoorOpenPausesFanAndTriggersBuzzerAfter60Seconds" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = RefrigeratorHsmTest.DoorOpenPausesFanAndTriggersBuzzerAfter60Seconds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RefrigeratorHsmTest
+[ RUN      ] RefrigeratorHsmTest.DoorOpenPausesFanAndTriggersBuzzerAfter60Seconds
+[       OK ] RefrigeratorHsmTest.DoorOpenPausesFanAndTriggersBuzzerAfter60Seconds (0 ms)
+[----------] 1 test from RefrigeratorHsmTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RefrigeratorHsmTest.DoorOpenPausesFanAndTriggersBuzzerAfter60Seconds" end time: Dec 25 09:25 +07
+"RefrigeratorHsmTest.DoorOpenPausesFanAndTriggersBuzzerAfter60Seconds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/25 Testing: RefrigeratorHsmTest.CriticalSensorFaultEntersFaultSafeModeAndRecovers
+23/25 Test: RefrigeratorHsmTest.CriticalSensorFaultEntersFaultSafeModeAndRecovers
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=RefrigeratorHsmTest.CriticalSensorFaultEntersFaultSafeModeAndRecovers" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"RefrigeratorHsmTest.CriticalSensorFaultEntersFaultSafeModeAndRecovers" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = RefrigeratorHsmTest.CriticalSensorFaultEntersFaultSafeModeAndRecovers
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RefrigeratorHsmTest
+[ RUN      ] RefrigeratorHsmTest.CriticalSensorFaultEntersFaultSafeModeAndRecovers
+[       OK ] RefrigeratorHsmTest.CriticalSensorFaultEntersFaultSafeModeAndRecovers (0 ms)
+[----------] 1 test from RefrigeratorHsmTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RefrigeratorHsmTest.CriticalSensorFaultEntersFaultSafeModeAndRecovers" end time: Dec 25 09:25 +07
+"RefrigeratorHsmTest.CriticalSensorFaultEntersFaultSafeModeAndRecovers" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/25 Testing: RefrigeratorHsmTest.FaultSafeOnHonorsAntiShortCycleGuard
+24/25 Test: RefrigeratorHsmTest.FaultSafeOnHonorsAntiShortCycleGuard
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=RefrigeratorHsmTest.FaultSafeOnHonorsAntiShortCycleGuard" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"RefrigeratorHsmTest.FaultSafeOnHonorsAntiShortCycleGuard" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = RefrigeratorHsmTest.FaultSafeOnHonorsAntiShortCycleGuard
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RefrigeratorHsmTest
+[ RUN      ] RefrigeratorHsmTest.FaultSafeOnHonorsAntiShortCycleGuard
+[       OK ] RefrigeratorHsmTest.FaultSafeOnHonorsAntiShortCycleGuard (0 ms)
+[----------] 1 test from RefrigeratorHsmTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RefrigeratorHsmTest.FaultSafeOnHonorsAntiShortCycleGuard" end time: Dec 25 09:25 +07
+"RefrigeratorHsmTest.FaultSafeOnHonorsAntiShortCycleGuard" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/25 Testing: RefrigeratorIntegrationTest.ClosedLoopThermalPlantCoolsToSetpoint
+25/25 Test: RefrigeratorIntegrationTest.ClosedLoopThermalPlantCoolsToSetpoint
+Command: "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests" "--gtest_filter=RefrigeratorIntegrationTest.ClosedLoopThermalPlantCoolsToSetpoint" "--gtest_also_run_disabled_tests"
+Directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests
+"RefrigeratorIntegrationTest.ClosedLoopThermalPlantCoolsToSetpoint" start time: Dec 25 09:25 +07
+Output:
+----------------------------------------------------------
+Running main() from gmock_main.cc
+Note: Google Test filter = RefrigeratorIntegrationTest.ClosedLoopThermalPlantCoolsToSetpoint
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RefrigeratorIntegrationTest
+[ RUN      ] RefrigeratorIntegrationTest.ClosedLoopThermalPlantCoolsToSetpoint
+[       OK ] RefrigeratorIntegrationTest.ClosedLoopThermalPlantCoolsToSetpoint (1 ms)
+[----------] 1 test from RefrigeratorIntegrationTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RefrigeratorIntegrationTest.ClosedLoopThermalPlantCoolsToSetpoint" end time: Dec 25 09:25 +07
+"RefrigeratorIntegrationTest.ClosedLoopThermalPlantCoolsToSetpoint" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 25 09:25 +07

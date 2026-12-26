@@ -1,0 +1,8 @@
+# Hashes of file build rules.
+8b4ba1826dfe7f745a719842cea3f169 src/app/CMakeFiles/smart_fridge_hmi_autogen
+8b4ba1826dfe7f745a719842cea3f169 src/app/CMakeFiles/smart_fridge_hmi_autogen_timestamp_deps
+47a8c935f01663090b24f56ca60fb6a5 src/app/qrc_qml.cpp
+967f8ad9d21a8ae285f6ecf0a08eec8c src/app/smart_fridge_hmi_autogen/timestamp
+e662938a9865d5c1921f00ec83bb8d6a src/viewmodels/CMakeFiles/fridge_viewmodels_autogen
+e662938a9865d5c1921f00ec83bb8d6a src/viewmodels/CMakeFiles/fridge_viewmodels_autogen_timestamp_deps
+ff4bc3c60a56eccd817029c018005c7e src/viewmodels/fridge_viewmodels_autogen/timestamp

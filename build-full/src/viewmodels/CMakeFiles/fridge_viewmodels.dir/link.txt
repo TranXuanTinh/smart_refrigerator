@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfridge_viewmodels.a CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o
+/usr/bin/ranlib libfridge_viewmodels.a

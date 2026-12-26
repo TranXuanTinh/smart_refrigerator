@@ -1,0 +1,104 @@
+[
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/src/core",
+  "command": "/usr/bin/c++  -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src -std=c++17 -Wall -Wextra -Wpedantic --coverage -O0 -g -o CMakeFiles/fridge_core.dir/src/bsw/EventQueue.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src/bsw/EventQueue.cpp",
+  "file": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src/bsw/EventQueue.cpp",
+  "output": "src/core/CMakeFiles/fridge_core.dir/src/bsw/EventQueue.cpp.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/src/core",
+  "command": "/usr/bin/c++  -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src -std=c++17 -Wall -Wextra -Wpedantic --coverage -O0 -g -o CMakeFiles/fridge_core.dir/src/bsw/ActiveObject.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src/bsw/ActiveObject.cpp",
+  "file": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src/bsw/ActiveObject.cpp",
+  "output": "src/core/CMakeFiles/fridge_core.dir/src/bsw/ActiveObject.cpp.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/src/core",
+  "command": "/usr/bin/c++  -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src -std=c++17 -Wall -Wextra -Wpedantic --coverage -O0 -g -o CMakeFiles/fridge_core.dir/src/bsw/TimerService.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src/bsw/TimerService.cpp",
+  "file": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src/bsw/TimerService.cpp",
+  "output": "src/core/CMakeFiles/fridge_core.dir/src/bsw/TimerService.cpp.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/src/core",
+  "command": "/usr/bin/c++  -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src -std=c++17 -Wall -Wextra -Wpedantic --coverage -O0 -g -o CMakeFiles/fridge_core.dir/src/bsw/NtcConverter.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src/bsw/NtcConverter.cpp",
+  "file": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src/bsw/NtcConverter.cpp",
+  "output": "src/core/CMakeFiles/fridge_core.dir/src/bsw/NtcConverter.cpp.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/src/core",
+  "command": "/usr/bin/c++  -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src -std=c++17 -Wall -Wextra -Wpedantic --coverage -O0 -g -o CMakeFiles/fridge_core.dir/src/bsw/FaultManager.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src/bsw/FaultManager.cpp",
+  "file": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src/bsw/FaultManager.cpp",
+  "output": "src/core/CMakeFiles/fridge_core.dir/src/bsw/FaultManager.cpp.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/src/core",
+  "command": "/usr/bin/c++  -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src -std=c++17 -Wall -Wextra -Wpedantic --coverage -O0 -g -o CMakeFiles/fridge_core.dir/src/app/RefrigeratorHsm.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src/app/RefrigeratorHsm.cpp",
+  "file": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/src/app/RefrigeratorHsm.cpp",
+  "output": "src/core/CMakeFiles/fridge_core.dir/src/app/RefrigeratorHsm.cpp.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/src/services",
+  "command": "/usr/bin/c++  -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include -std=c++17 -Wall -Wextra -Wpedantic --coverage -O0 -g -o CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ScaledClock.cpp",
+  "file": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ScaledClock.cpp",
+  "output": "src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/src/services",
+  "command": "/usr/bin/c++  -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include -std=c++17 -Wall -Wextra -Wpedantic --coverage -O0 -g -o CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ThermalPlantSimulator.cpp",
+  "file": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ThermalPlantSimulator.cpp",
+  "output": "src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/src/services",
+  "command": "/usr/bin/c++  -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include -std=c++17 -Wall -Wextra -Wpedantic --coverage -O0 -g -o CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/SimulatedRefrigeratorHal.cpp",
+  "file": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/SimulatedRefrigeratorHal.cpp",
+  "output": "src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests",
+  "command": "/usr/bin/c++  -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include -isystem /usr/src/googletest/googlemock/include -isystem /usr/src/googletest/googlemock -isystem /usr/src/googletest/googletest/include -isystem /usr/src/googletest/googletest -std=c++17 -DGTEST_HAS_PTHREAD=1 -Wall -Wextra -Wpedantic --coverage -O0 -g -o CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_ntc_converter.cpp",
+  "file": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_ntc_converter.cpp",
+  "output": "tests/CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests",
+  "command": "/usr/bin/c++  -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include -isystem /usr/src/googletest/googlemock/include -isystem /usr/src/googletest/googlemock -isystem /usr/src/googletest/googletest/include -isystem /usr/src/googletest/googletest -std=c++17 -DGTEST_HAS_PTHREAD=1 -Wall -Wextra -Wpedantic --coverage -O0 -g -o CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_event_queue_and_timers.cpp",
+  "file": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_event_queue_and_timers.cpp",
+  "output": "tests/CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests",
+  "command": "/usr/bin/c++  -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include -isystem /usr/src/googletest/googlemock/include -isystem /usr/src/googletest/googlemock -isystem /usr/src/googletest/googletest/include -isystem /usr/src/googletest/googletest -std=c++17 -DGTEST_HAS_PTHREAD=1 -Wall -Wextra -Wpedantic --coverage -O0 -g -o CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_fault_manager.cpp",
+  "file": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_fault_manager.cpp",
+  "output": "tests/CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests",
+  "command": "/usr/bin/c++  -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include -isystem /usr/src/googletest/googlemock/include -isystem /usr/src/googletest/googlemock -isystem /usr/src/googletest/googletest/include -isystem /usr/src/googletest/googletest -std=c++17 -DGTEST_HAS_PTHREAD=1 -Wall -Wextra -Wpedantic --coverage -O0 -g -o CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_refrigerator_hsm.cpp",
+  "file": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_refrigerator_hsm.cpp",
+  "output": "tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/googletest/googlemock",
+  "command": "/usr/bin/c++  -I/usr/src/googletest/googlemock/include -I/usr/src/googletest/googlemock -isystem /usr/src/googletest/googletest/include -isystem /usr/src/googletest/googletest -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /usr/src/googletest/googlemock/src/gmock-all.cc",
+  "file": "/usr/src/googletest/googlemock/src/gmock-all.cc",
+  "output": "googletest/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/googletest/googlemock",
+  "command": "/usr/bin/c++  -isystem /usr/src/googletest/googlemock/include -isystem /usr/src/googletest/googlemock -isystem /usr/src/googletest/googletest/include -isystem /usr/src/googletest/googletest -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /usr/src/googletest/googlemock/src/gmock_main.cc",
+  "file": "/usr/src/googletest/googlemock/src/gmock_main.cc",
+  "output": "googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/googletest/googletest",
+  "command": "/usr/bin/c++  -I/usr/src/googletest/googletest/include -I/usr/src/googletest/googletest -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /usr/src/googletest/googletest/src/gtest-all.cc",
+  "file": "/usr/src/googletest/googletest/src/gtest-all.cc",
+  "output": "googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/googletest/googletest",
+  "command": "/usr/bin/c++  -isystem /usr/src/googletest/googletest/include -isystem /usr/src/googletest/googletest -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /usr/src/googletest/googletest/src/gtest_main.cc",
+  "file": "/usr/src/googletest/googletest/src/gtest_main.cc",
+  "output": "googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+}
+]
