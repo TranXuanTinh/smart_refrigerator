@@ -5,7 +5,7 @@ A layered **C++17** embedded appliance controller and **Qt/QML MVVM Simulator** 
 - **Zero-Qt Core (`fridge_core`)**: Pure C++17 HAL interfaces (Dependency Injection), QP-style `ActiveObject` & bounded `EventQueue`, cooperative `TimerService`, `NtcConverter`, debounced `FaultManager`, and `RefrigeratorHsm`.
 - **Thermal Simulation Services (`fridge_services`)**: Pure C++17 1st-order compartment thermal model, runtime-adjustable `ScaledClock` (`1x–120x`), and fault injection adapter.
 - **Automated Unit Tests (`fridge_core_tests`)**: Headless Google Test & Google Mock suite verifying NTC curves, BSW concurrency, compressor anti-short-cycle interlocks, defrost cycles, door alarms, and `FaultSafeMode`.
-- **MVVM HMI Simulator (`smart_fridge_hmi`)**: Dark-themed QML dashboard adapted from `HMI_QT_Embedded`, supporting **Qt6** (primary) with automatic **Qt5.15** fallback.
+- **MVVM HMI Simulator (`smart_fridge_hmi`)**: Dark-themed QML dashboard adapted from `HMI_QT_Embedded`, targeting **Qt 5.15** (`QtQuick 2.15` / `QtQuick.Controls 2.15`).
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for FR/NFR specifications, MCU I/O mapping, and the UML HSM diagram, and [docs/REVIEW_CHECKLIST.md](docs/REVIEW_CHECKLIST.md) for Git workflow and code review guidelines.
 
@@ -20,11 +20,10 @@ sudo apt install -y build-essential cmake libgtest-dev libgmock-dev lcov
 ```
 *(Note: If `libgmock-dev` is not installed, `tests/CMakeLists.txt` automatically builds GoogleMock from `/usr/src/googletest` if present.)*
 
-### Optional HMI Simulator (Qt6 Recommended)
+### Optional HMI Simulator (Qt 5.15)
 ```bash
-sudo apt install -y qt6-base-dev qt6-declarative-dev qml6-module-qtquick-controls qml6-module-qtquick-layouts qml6-module-qtquick-window
+sudo apt install -y qtbase5-dev qtdeclarative5-dev qtquickcontrols2-5-dev qml-module-qtquick2 qml-module-qtquick-window2 qml-module-qtquick-controls2 qml-module-qtquick-layouts
 ```
-*(If Qt6 development packages are absent, CMake automatically falls back to Qt5.15 when `qtbase5-dev` / `qtdeclarative5-dev` are installed.)*
 
 ---
 
@@ -45,7 +44,7 @@ lcov --summary build-headless/core_coverage.info
 genhtml build-headless/core_coverage.info --output-directory build-headless/coverage_html
 ```
 
-### 3. Full Qt/QML HMI Simulator Build & Launch
+### 3. Full Qt 5 / QML HMI Simulator Build & Launch
 ```bash
 cmake -S . -B build-full -DBUILD_HMI=ON -DBUILD_TESTS=ON
 cmake --build build-full -j$(nproc)
@@ -54,7 +53,7 @@ cmake --build build-full -j$(nproc)
 
 For headless CI smoke testing:
 ```bash
-QT_QPA_PLATFORM=offscreen timeout 3 ./build-full/src/app/smart_fridge_hmi
+QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software timeout 3 ./build-full/src/app/smart_fridge_hmi
 ```
 
 ---

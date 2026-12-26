@@ -32,17 +32,10 @@ endif()
 add_subdirectory(src/core)
 add_subdirectory(src/services)
 
-# ── Optional Qt/QML HMI Simulator (Qt6 preferred, Qt5.15 fallback) ─────────
+# ── Optional Qt 5.15 / QML HMI Simulator ──────────────────────────────────
 if(BUILD_HMI)
-    find_package(Qt6 COMPONENTS Core Quick QuickControls2 Gui QUIET)
-    if(Qt6_FOUND)
-        set(FRIDGE_QT_MAJOR 6)
-        message(STATUS "SmartRefrigerator HMI: using Qt6 (${Qt6_VERSION})")
-    else()
-        find_package(Qt5 5.15 COMPONENTS Core Quick QuickControls2 Gui REQUIRED)
-        set(FRIDGE_QT_MAJOR 5)
-        message(STATUS "SmartRefrigerator HMI: Qt6 dev packages not found; falling back to Qt5 (${Qt5_VERSION})")
-    endif()
+    find_package(Qt5 5.15 COMPONENTS Core Quick QuickControls2 Gui REQUIRED)
+    message(STATUS "SmartRefrigerator HMI: using Qt5 (${Qt5_VERSION})")
 
     add_subdirectory(src/viewmodels)
     add_subdirectory(src/app)

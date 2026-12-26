@@ -15,14 +15,11 @@
 #include "SimulationControlViewModel.h"
 
 int main(int argc, char* argv[]) {
+    QCoreApplication::setAttribute(Qt::AA_EnableHighDpiScaling);
     QGuiApplication app(argc, argv);
     QGuiApplication::setApplicationName(QStringLiteral("Smart Refrigerator HMI Simulator"));
     QGuiApplication::setOrganizationName(QStringLiteral("Embedded Appliance Lab"));
-#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
-    QQuickStyle::setStyle(QStringLiteral("Basic"));
-#else
     QQuickStyle::setStyle(QStringLiteral("Default"));
-#endif
 
     // ── Dependency Injection Composition Root ──────────────────────────────
     // Pure C++17 services & Core Active Object (zero Qt dependency inside Core)

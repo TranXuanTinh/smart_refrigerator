@@ -14,7 +14,7 @@
 | **FR-06** | Automatic Defrost Cycle | Triggered at `8 h` accumulated compressor runtime (or manual force). Heater ON until `T_evap >= +8.0 °C` or `30 min` backup safety timeout, followed by `5 min` drip pause, then runtime reset. |
 | **FR-07** | Door-Open Alarm | `50 ms` reed-switch debounce, immediate evaporator fan cut-off when open, buzzer alarm after `60 s`. |
 | **FR-08** | Diagnostics & Fault Safe Mode | 3-sample debounced NTC Short (`ADC <= 40`) / Open (`ADC >= 4055`) DTCs plus sustained Over-Temperature warnings (suppressed during defrost). Fridge/Freezer NTC faults trigger `FaultSafeMode` (`30 min OFF / 15 min ON` limp-home duty, heater OFF). Evaporator NTC fault keeps system operational using timer-only defrost termination. |
-| **FR-09** | Qt/QML MVVM HMI Simulator | Displays live temperatures, raw ADC values, HSM state, actuator status, protection timers, and DTC banner with controls for ambient temperature, time scale, door toggle, mode selection, and NTC fault injection. |
+| **FR-09** | Qt5 / QML MVVM HMI Simulator | Displays live temperatures, raw ADC values, HSM state, actuator status, protection timers, and DTC banner with controls for ambient temperature, time scale, door toggle, mode selection, and NTC fault injection. |
 
 ### Non-Functional Requirements (NFR)
 
@@ -50,7 +50,7 @@ graph TD
     subgraph View ["View Layer (QML)"]
         MainQML[Main.qml / Theme.qml / Panels]
     end
-    subgraph VM ["ViewModel Layer (fridge_viewmodels — Qt)"]
+    subgraph VM ["ViewModel Layer (fridge_viewmodels — Qt5)"]
         RefVM[RefrigeratorViewModel]
         SimVM[SimulationControlViewModel]
         DiagVM[DiagnosticsViewModel]

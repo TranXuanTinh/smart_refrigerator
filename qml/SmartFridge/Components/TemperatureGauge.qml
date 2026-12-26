@@ -1,7 +1,7 @@
 import QtQuick 2.15
 import SmartFridge 1.0
 
-// Pure QtQuick Canvas circular temperature gauge (compatible with Qt6 and Qt5.15).
+// Pure QtQuick 2.15 Canvas circular temperature gauge (Qt 5.15).
 Item {
     id: root
 
