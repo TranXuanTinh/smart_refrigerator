@@ -54,10 +54,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator
+CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless
+CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-headless
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -79,57 +79,6 @@ clean: src/core/clean
 clean: src/services/clean
 clean: tests/clean
 .PHONY : clean
-
-#=============================================================================
-# Directory level rules for directory googletest
-
-# Recursive "all" directory target.
-googletest/all: googletest/googlemock/all
-.PHONY : googletest/all
-
-# Recursive "preinstall" directory target.
-googletest/preinstall: googletest/googlemock/preinstall
-.PHONY : googletest/preinstall
-
-# Recursive "clean" directory target.
-googletest/clean: googletest/googlemock/clean
-.PHONY : googletest/clean
-
-#=============================================================================
-# Directory level rules for directory googletest/googlemock
-
-# Recursive "all" directory target.
-googletest/googlemock/all: googletest/googlemock/CMakeFiles/gmock.dir/all
-googletest/googlemock/all: googletest/googlemock/CMakeFiles/gmock_main.dir/all
-googletest/googlemock/all: googletest/googletest/all
-.PHONY : googletest/googlemock/all
-
-# Recursive "preinstall" directory target.
-googletest/googlemock/preinstall: googletest/googletest/preinstall
-.PHONY : googletest/googlemock/preinstall
-
-# Recursive "clean" directory target.
-googletest/googlemock/clean: googletest/googlemock/CMakeFiles/gmock.dir/clean
-googletest/googlemock/clean: googletest/googlemock/CMakeFiles/gmock_main.dir/clean
-googletest/googlemock/clean: googletest/googletest/clean
-.PHONY : googletest/googlemock/clean
-
-#=============================================================================
-# Directory level rules for directory googletest/googletest
-
-# Recursive "all" directory target.
-googletest/googletest/all: googletest/googletest/CMakeFiles/gtest.dir/all
-googletest/googletest/all: googletest/googletest/CMakeFiles/gtest_main.dir/all
-.PHONY : googletest/googletest/all
-
-# Recursive "preinstall" directory target.
-googletest/googletest/preinstall:
-.PHONY : googletest/googletest/preinstall
-
-# Recursive "clean" directory target.
-googletest/googletest/clean: googletest/googletest/CMakeFiles/gtest.dir/clean
-googletest/googletest/clean: googletest/googletest/CMakeFiles/gtest_main.dir/clean
-.PHONY : googletest/googletest/clean
 
 #=============================================================================
 # Directory level rules for directory src/core
@@ -174,7 +123,6 @@ tests/preinstall:
 
 # Recursive "clean" directory target.
 tests/clean: tests/CMakeFiles/fridge_core_tests.dir/clean
-tests/clean: googletest/clean
 .PHONY : tests/clean
 
 #=============================================================================
@@ -184,14 +132,14 @@ tests/clean: googletest/clean
 src/core/CMakeFiles/fridge_core.dir/all:
 	$(MAKE) $(MAKESILENT) -f src/core/CMakeFiles/fridge_core.dir/build.make src/core/CMakeFiles/fridge_core.dir/depend
 	$(MAKE) $(MAKESILENT) -f src/core/CMakeFiles/fridge_core.dir/build.make src/core/CMakeFiles/fridge_core.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles --progress-num=1,2,3,4,5,6,7 "Built target fridge_core"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-headless/CMakeFiles --progress-num=1,2,3,4,5,6,7 "Built target fridge_core"
 .PHONY : src/core/CMakeFiles/fridge_core.dir/all
 
 # Build rule for subdir invocation for target.
 src/core/CMakeFiles/fridge_core.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 7
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-headless/CMakeFiles 7
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/core/CMakeFiles/fridge_core.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-headless/CMakeFiles 0
 .PHONY : src/core/CMakeFiles/fridge_core.dir/rule
 
 # Convenience name for target.
@@ -210,14 +158,14 @@ src/core/CMakeFiles/fridge_core.dir/clean:
 src/services/CMakeFiles/fridge_services.dir/all: src/core/CMakeFiles/fridge_core.dir/all
 	$(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/depend
 	$(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles --progress-num=13,14,15,16 "Built target fridge_services"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-headless/CMakeFiles --progress-num=13,14,15,16 "Built target fridge_services"
 .PHONY : src/services/CMakeFiles/fridge_services.dir/all
 
 # Build rule for subdir invocation for target.
 src/services/CMakeFiles/fridge_services.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 11
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-headless/CMakeFiles 11
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/services/CMakeFiles/fridge_services.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-headless/CMakeFiles 0
 .PHONY : src/services/CMakeFiles/fridge_services.dir/rule
 
 # Convenience name for target.
@@ -235,19 +183,16 @@ src/services/CMakeFiles/fridge_services.dir/clean:
 # All Build rule for target.
 tests/CMakeFiles/fridge_core_tests.dir/all: src/core/CMakeFiles/fridge_core.dir/all
 tests/CMakeFiles/fridge_core_tests.dir/all: src/services/CMakeFiles/fridge_services.dir/all
-tests/CMakeFiles/fridge_core_tests.dir/all: googletest/googlemock/CMakeFiles/gmock.dir/all
-tests/CMakeFiles/fridge_core_tests.dir/all: googletest/googlemock/CMakeFiles/gmock_main.dir/all
-tests/CMakeFiles/fridge_core_tests.dir/all: googletest/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/fridge_core_tests.dir/build.make tests/CMakeFiles/fridge_core_tests.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/fridge_core_tests.dir/build.make tests/CMakeFiles/fridge_core_tests.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles --progress-num=8,9,10,11,12 "Built target fridge_core_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-headless/CMakeFiles --progress-num=8,9,10,11,12 "Built target fridge_core_tests"
 .PHONY : tests/CMakeFiles/fridge_core_tests.dir/all
 
 # Build rule for subdir invocation for target.
 tests/CMakeFiles/fridge_core_tests.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 22
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-headless/CMakeFiles 16
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/fridge_core_tests.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-headless/CMakeFiles 0
 .PHONY : tests/CMakeFiles/fridge_core_tests.dir/rule
 
 # Convenience name for target.
@@ -258,111 +203,6 @@ fridge_core_tests: tests/CMakeFiles/fridge_core_tests.dir/rule
 tests/CMakeFiles/fridge_core_tests.dir/clean:
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/fridge_core_tests.dir/build.make tests/CMakeFiles/fridge_core_tests.dir/clean
 .PHONY : tests/CMakeFiles/fridge_core_tests.dir/clean
-
-#=============================================================================
-# Target rules for target googletest/googlemock/CMakeFiles/gmock.dir
-
-# All Build rule for target.
-googletest/googlemock/CMakeFiles/gmock.dir/all: googletest/googletest/CMakeFiles/gtest.dir/all
-	$(MAKE) $(MAKESILENT) -f googletest/googlemock/CMakeFiles/gmock.dir/build.make googletest/googlemock/CMakeFiles/gmock.dir/depend
-	$(MAKE) $(MAKESILENT) -f googletest/googlemock/CMakeFiles/gmock.dir/build.make googletest/googlemock/CMakeFiles/gmock.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles --progress-num=17,18 "Built target gmock"
-.PHONY : googletest/googlemock/CMakeFiles/gmock.dir/all
-
-# Build rule for subdir invocation for target.
-googletest/googlemock/CMakeFiles/gmock.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 googletest/googlemock/CMakeFiles/gmock.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 0
-.PHONY : googletest/googlemock/CMakeFiles/gmock.dir/rule
-
-# Convenience name for target.
-gmock: googletest/googlemock/CMakeFiles/gmock.dir/rule
-.PHONY : gmock
-
-# clean rule for target.
-googletest/googlemock/CMakeFiles/gmock.dir/clean:
-	$(MAKE) $(MAKESILENT) -f googletest/googlemock/CMakeFiles/gmock.dir/build.make googletest/googlemock/CMakeFiles/gmock.dir/clean
-.PHONY : googletest/googlemock/CMakeFiles/gmock.dir/clean
-
-#=============================================================================
-# Target rules for target googletest/googlemock/CMakeFiles/gmock_main.dir
-
-# All Build rule for target.
-googletest/googlemock/CMakeFiles/gmock_main.dir/all: googletest/googlemock/CMakeFiles/gmock.dir/all
-googletest/googlemock/CMakeFiles/gmock_main.dir/all: googletest/googletest/CMakeFiles/gtest.dir/all
-	$(MAKE) $(MAKESILENT) -f googletest/googlemock/CMakeFiles/gmock_main.dir/build.make googletest/googlemock/CMakeFiles/gmock_main.dir/depend
-	$(MAKE) $(MAKESILENT) -f googletest/googlemock/CMakeFiles/gmock_main.dir/build.make googletest/googlemock/CMakeFiles/gmock_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles --progress-num=19,20 "Built target gmock_main"
-.PHONY : googletest/googlemock/CMakeFiles/gmock_main.dir/all
-
-# Build rule for subdir invocation for target.
-googletest/googlemock/CMakeFiles/gmock_main.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 6
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 googletest/googlemock/CMakeFiles/gmock_main.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 0
-.PHONY : googletest/googlemock/CMakeFiles/gmock_main.dir/rule
-
-# Convenience name for target.
-gmock_main: googletest/googlemock/CMakeFiles/gmock_main.dir/rule
-.PHONY : gmock_main
-
-# clean rule for target.
-googletest/googlemock/CMakeFiles/gmock_main.dir/clean:
-	$(MAKE) $(MAKESILENT) -f googletest/googlemock/CMakeFiles/gmock_main.dir/build.make googletest/googlemock/CMakeFiles/gmock_main.dir/clean
-.PHONY : googletest/googlemock/CMakeFiles/gmock_main.dir/clean
-
-#=============================================================================
-# Target rules for target googletest/googletest/CMakeFiles/gtest.dir
-
-# All Build rule for target.
-googletest/googletest/CMakeFiles/gtest.dir/all:
-	$(MAKE) $(MAKESILENT) -f googletest/googletest/CMakeFiles/gtest.dir/build.make googletest/googletest/CMakeFiles/gtest.dir/depend
-	$(MAKE) $(MAKESILENT) -f googletest/googletest/CMakeFiles/gtest.dir/build.make googletest/googletest/CMakeFiles/gtest.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles --progress-num=21,22 "Built target gtest"
-.PHONY : googletest/googletest/CMakeFiles/gtest.dir/all
-
-# Build rule for subdir invocation for target.
-googletest/googletest/CMakeFiles/gtest.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 googletest/googletest/CMakeFiles/gtest.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 0
-.PHONY : googletest/googletest/CMakeFiles/gtest.dir/rule
-
-# Convenience name for target.
-gtest: googletest/googletest/CMakeFiles/gtest.dir/rule
-.PHONY : gtest
-
-# clean rule for target.
-googletest/googletest/CMakeFiles/gtest.dir/clean:
-	$(MAKE) $(MAKESILENT) -f googletest/googletest/CMakeFiles/gtest.dir/build.make googletest/googletest/CMakeFiles/gtest.dir/clean
-.PHONY : googletest/googletest/CMakeFiles/gtest.dir/clean
-
-#=============================================================================
-# Target rules for target googletest/googletest/CMakeFiles/gtest_main.dir
-
-# All Build rule for target.
-googletest/googletest/CMakeFiles/gtest_main.dir/all: googletest/googletest/CMakeFiles/gtest.dir/all
-	$(MAKE) $(MAKESILENT) -f googletest/googletest/CMakeFiles/gtest_main.dir/build.make googletest/googletest/CMakeFiles/gtest_main.dir/depend
-	$(MAKE) $(MAKESILENT) -f googletest/googletest/CMakeFiles/gtest_main.dir/build.make googletest/googletest/CMakeFiles/gtest_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles --progress-num=23,24 "Built target gtest_main"
-.PHONY : googletest/googletest/CMakeFiles/gtest_main.dir/all
-
-# Build rule for subdir invocation for target.
-googletest/googletest/CMakeFiles/gtest_main.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 googletest/googletest/CMakeFiles/gtest_main.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/CMakeFiles 0
-.PHONY : googletest/googletest/CMakeFiles/gtest_main.dir/rule
-
-# Convenience name for target.
-gtest_main: googletest/googletest/CMakeFiles/gtest_main.dir/rule
-.PHONY : gtest_main
-
-# clean rule for target.
-googletest/googletest/CMakeFiles/gtest_main.dir/clean:
-	$(MAKE) $(MAKESILENT) -f googletest/googletest/CMakeFiles/gtest_main.dir/build.make googletest/googletest/CMakeFiles/gtest_main.dir/clean
-.PHONY : googletest/googletest/CMakeFiles/gtest_main.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

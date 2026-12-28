@@ -1,8 +1,8 @@
 src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o: \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ScaledClock.cpp \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/ScaledClock.cpp \
  /usr/include/stdc-predef.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include/fridge/services/ScaledClock.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/IClock.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/include/fridge/services/ScaledClock.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/IClock.h \
  /usr/include/c++/13/chrono /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \

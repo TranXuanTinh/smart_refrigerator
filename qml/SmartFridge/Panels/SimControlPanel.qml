@@ -45,12 +45,44 @@ Rectangle {
             }
 
             Slider {
+                id: ambientSlider
                 Layout.fillWidth: true
                 from: 10
                 to: 45
                 stepSize: 0.5
                 value: simViewModel.ambientTempC
                 onMoved: simViewModel.ambientTempC = value
+
+                background: Rectangle {
+                    x: ambientSlider.leftPadding
+                    y: ambientSlider.topPadding + ambientSlider.availableHeight / 2 - height / 2
+                    implicitWidth: 200
+                    implicitHeight: 6
+                    width: ambientSlider.availableWidth
+                    height: implicitHeight
+                    radius: 3
+                    color: Theme.backgroundLight
+                    border.width: 1
+                    border.color: Theme.surfaceBorder
+
+                    Rectangle {
+                        width: ambientSlider.visualPosition * parent.width
+                        height: parent.height
+                        color: Theme.accentCyan
+                        radius: 3
+                    }
+                }
+
+                handle: Rectangle {
+                    x: ambientSlider.leftPadding + ambientSlider.visualPosition * (ambientSlider.availableWidth - width)
+                    y: ambientSlider.topPadding + ambientSlider.availableHeight / 2 - height / 2
+                    implicitWidth: 18
+                    implicitHeight: 18
+                    radius: 9
+                    color: ambientSlider.pressed ? Theme.backgroundLight : Theme.surface
+                    border.width: 2
+                    border.color: Theme.accentCyan
+                }
             }
         }
 
@@ -76,12 +108,44 @@ Rectangle {
             }
 
             Slider {
+                id: timeScaleSlider
                 Layout.fillWidth: true
                 from: 1
                 to: 120
                 stepSize: 1
                 value: simViewModel.timeScale
                 onMoved: simViewModel.timeScale = value
+
+                background: Rectangle {
+                    x: timeScaleSlider.leftPadding
+                    y: timeScaleSlider.topPadding + timeScaleSlider.availableHeight / 2 - height / 2
+                    implicitWidth: 200
+                    implicitHeight: 6
+                    width: timeScaleSlider.availableWidth
+                    height: implicitHeight
+                    radius: 3
+                    color: Theme.backgroundLight
+                    border.width: 1
+                    border.color: Theme.surfaceBorder
+
+                    Rectangle {
+                        width: timeScaleSlider.visualPosition * parent.width
+                        height: parent.height
+                        color: Theme.infoPurple
+                        radius: 3
+                    }
+                }
+
+                handle: Rectangle {
+                    x: timeScaleSlider.leftPadding + timeScaleSlider.visualPosition * (timeScaleSlider.availableWidth - width)
+                    y: timeScaleSlider.topPadding + timeScaleSlider.availableHeight / 2 - height / 2
+                    implicitWidth: 18
+                    implicitHeight: 18
+                    radius: 9
+                    color: timeScaleSlider.pressed ? Theme.backgroundLight : Theme.surface
+                    border.width: 2
+                    border.color: Theme.infoPurple
+                }
             }
         }
 

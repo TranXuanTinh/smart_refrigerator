@@ -13,10 +13,12 @@ Button {
 
     background: Rectangle {
         radius: Theme.radiusMd
-        color: root.isActive ? Qt.darker(root.glowColor, 2.8) : Theme.surface
-        border.width: 1
+        color: root.isActive ? Qt.rgba(root.glowColor.r, root.glowColor.g, root.glowColor.b, 0.14)
+             : root.hovered  ? Theme.surfaceLight
+             : Theme.surface
+        border.width: root.isActive ? 1.5 : 1
         border.color: root.isActive ? root.glowColor
-                    : root.hovered  ? Qt.lighter(Theme.surfaceBorder, 1.35)
+                    : root.hovered  ? Theme.textDim
                     : Theme.surfaceBorder
 
         Behavior on color { ColorAnimation { duration: Theme.animFast } }

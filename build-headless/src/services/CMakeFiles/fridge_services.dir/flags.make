@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src -I/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include
+CXX_INCLUDES = -I/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/include -I/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src -I/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include
 
 CXX_FLAGS = -std=c++17 -Wall -Wextra -Wpedantic --coverage -O0 -g
 

@@ -1,10 +1,10 @@
 tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_refrigerator_hsm.cpp \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_refrigerator_hsm.cpp \
  /usr/include/stdc-predef.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/app/RefrigeratorHsm.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/app/RefrigeratorConfig.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/FaultManager.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/NtcConverter.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/app/RefrigeratorHsm.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/app/RefrigeratorConfig.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/FaultManager.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/NtcConverter.h \
  /usr/include/c++/13/cstdint \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -26,7 +26,7 @@ tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/IClock.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/IClock.h \
  /usr/include/c++/13/chrono /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/c++/13/bits/chrono.h /usr/include/c++/13/ratio \
  /usr/include/c++/13/type_traits /usr/include/c++/13/limits \
@@ -84,11 +84,11 @@ tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: \
  /usr/include/c++/13/bits/memory_resource.h /usr/include/c++/13/cstddef \
  /usr/include/c++/13/bits/uses_allocator.h \
  /usr/include/c++/13/bits/uses_allocator_args.h /usr/include/c++/13/tuple \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/app/RefrigeratorSnapshot.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/HalTypes.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/ActiveObject.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/Event.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/EventQueue.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/app/RefrigeratorSnapshot.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/HalTypes.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/ActiveObject.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/Event.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/EventQueue.h \
  /usr/include/c++/13/condition_variable \
  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
  /usr/include/c++/13/cerrno /usr/include/errno.h \
@@ -143,9 +143,9 @@ tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: \
  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
  /usr/include/c++/13/thread /usr/include/c++/13/bits/std_thread.h \
  /usr/include/c++/13/bits/this_thread_sleep.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/TimerService.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/IActuatorHal.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/ISensorHal.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/TimerService.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/IActuatorHal.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/ISensorHal.h \
  /usr/include/c++/13/functional /usr/include/c++/13/bits/std_function.h \
  /usr/include/c++/13/unordered_map \
  /usr/include/c++/13/bits/unordered_map.h \
@@ -168,12 +168,12 @@ tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
  /usr/include/alloca.h /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
  /usr/include/c++/13/bits/std_abs.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include/fridge/services/SimulatedRefrigeratorHal.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include/fridge/services/ThermalPlantSimulator.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/mocks/FakeClock.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/mocks/MockActuatorHal.h \
- /usr/src/googletest/googlemock/include/gmock/gmock.h \
- /usr/src/googletest/googlemock/include/gmock/gmock-actions.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/include/fridge/services/SimulatedRefrigeratorHal.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/include/fridge/services/ThermalPlantSimulator.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/mocks/FakeClock.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/mocks/MockActuatorHal.h \
+ /home/tinhtran/miniconda3/include/gmock/gmock.h \
+ /home/tinhtran/miniconda3/include/gmock/gmock-actions.h \
  /usr/include/c++/13/algorithm \
  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
  /usr/include/c++/13/pstl/execution_defs.h /usr/include/c++/13/memory \
@@ -199,7 +199,7 @@ tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: \
  /usr/include/c++/13/bits/charconv.h \
  /usr/include/c++/13/bits/basic_string.tcc /usr/include/c++/13/utility \
  /usr/include/c++/13/bits/stl_relops.h \
- /usr/src/googletest/googlemock/include/gmock/internal/gmock-internal-utils.h \
+ /home/tinhtran/miniconda3/include/gmock/internal/gmock-internal-utils.h \
  /usr/include/c++/13/ostream /usr/include/c++/13/ios \
  /usr/include/c++/13/bits/ios_base.h \
  /usr/include/c++/13/bits/locale_classes.h \
@@ -215,19 +215,12 @@ tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: \
  /usr/include/c++/13/bits/locale_facets.tcc \
  /usr/include/c++/13/bits/basic_ios.tcc \
  /usr/include/c++/13/bits/ostream.tcc \
- /usr/src/googletest/googlemock/include/gmock/internal/gmock-port.h \
+ /home/tinhtran/miniconda3/include/gmock/internal/gmock-port.h \
  /usr/include/assert.h /usr/include/c++/13/stdlib.h \
  /usr/include/c++/13/iostream /usr/include/c++/13/istream \
  /usr/include/c++/13/bits/istream.tcc \
- /usr/src/googletest/googlemock/include/gmock/internal/custom/gmock-port.h \
- /usr/src/googletest/googletest/include/gtest/internal/gtest-port.h \
- /usr/include/string.h /usr/include/strings.h /usr/include/c++/13/locale \
- /usr/include/c++/13/bits/locale_facets_nonio.h \
- /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
- /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
- /usr/include/libintl.h /usr/include/c++/13/bits/codecvt.h \
- /usr/include/c++/13/bits/locale_facets_nonio.tcc \
- /usr/include/c++/13/bits/locale_conv.h \
+ /home/tinhtran/miniconda3/include/gtest/internal/gtest-port.h \
+ /usr/include/string.h /usr/include/strings.h \
  /usr/include/x86_64-linux-gnu/sys/stat.h \
  /usr/include/x86_64-linux-gnu/bits/stat.h \
  /usr/include/x86_64-linux-gnu/bits/struct_stat.h \
@@ -243,8 +236,15 @@ tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/statx-generic.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct_statx_timestamp.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct_statx.h \
- /usr/src/googletest/googletest/include/gtest/internal/custom/gtest-port.h \
- /usr/src/googletest/googletest/include/gtest/internal/gtest-port-arch.h \
+ /usr/include/c++/13/locale \
+ /usr/include/c++/13/bits/locale_facets_nonio.h \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
+ /usr/include/libintl.h /usr/include/c++/13/bits/codecvt.h \
+ /usr/include/c++/13/bits/locale_facets_nonio.tcc \
+ /usr/include/c++/13/bits/locale_conv.h \
+ /home/tinhtran/miniconda3/include/gtest/internal/custom/gtest-port.h \
+ /home/tinhtran/miniconda3/include/gtest/internal/gtest-port-arch.h \
  /usr/include/unistd.h /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
  /usr/include/x86_64-linux-gnu/bits/environments.h \
  /usr/include/x86_64-linux-gnu/bits/confname.h \
@@ -254,19 +254,9 @@ tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: \
  /usr/include/linux/close_range.h /usr/include/regex.h \
  /usr/include/c++/13/any /usr/include/c++/13/optional \
  /usr/include/c++/13/variant \
- /usr/src/googletest/googletest/include/gtest/gtest.h \
- /usr/include/c++/13/iomanip /usr/include/c++/13/bits/quoted_string.h \
- /usr/include/c++/13/sstream /usr/include/c++/13/bits/sstream.tcc \
- /usr/include/c++/13/set /usr/include/c++/13/bits/stl_tree.h \
- /usr/include/c++/13/bits/stl_set.h \
- /usr/include/c++/13/bits/stl_multiset.h \
- /usr/src/googletest/googletest/include/gtest/gtest-assertion-result.h \
- /usr/src/googletest/googletest/include/gtest/gtest-message.h \
- /usr/src/googletest/googletest/include/gtest/gtest-death-test.h \
- /usr/src/googletest/googletest/include/gtest/internal/gtest-death-test-internal.h \
- /usr/src/googletest/googletest/include/gtest/gtest-matchers.h \
- /usr/src/googletest/googletest/include/gtest/gtest-printers.h \
- /usr/src/googletest/googletest/include/gtest/internal/gtest-internal.h \
+ /home/tinhtran/miniconda3/include/gmock/internal/custom/gmock-port.h \
+ /home/tinhtran/miniconda3/include/gtest/gtest.h \
+ /home/tinhtran/miniconda3/include/gtest/internal/gtest-internal.h \
  /usr/include/x86_64-linux-gnu/sys/wait.h /usr/include/signal.h \
  /usr/include/x86_64-linux-gnu/bits/signum-generic.h \
  /usr/include/x86_64-linux-gnu/bits/signum-arch.h \
@@ -290,25 +280,35 @@ tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/sigthread.h \
  /usr/include/x86_64-linux-gnu/bits/signal_ext.h \
  /usr/include/x86_64-linux-gnu/bits/types/idtype_t.h \
- /usr/lib/gcc/x86_64-linux-gnu/13/include/float.h /usr/include/c++/13/map \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/float.h \
+ /usr/include/c++/13/iomanip /usr/include/c++/13/bits/quoted_string.h \
+ /usr/include/c++/13/sstream /usr/include/c++/13/bits/sstream.tcc \
+ /usr/include/c++/13/map /usr/include/c++/13/bits/stl_tree.h \
  /usr/include/c++/13/bits/stl_map.h \
- /usr/include/c++/13/bits/stl_multimap.h \
- /usr/src/googletest/googletest/include/gtest/internal/gtest-filepath.h \
- /usr/src/googletest/googletest/include/gtest/internal/gtest-string.h \
- /usr/src/googletest/googletest/include/gtest/internal/gtest-type-util.h \
+ /usr/include/c++/13/bits/stl_multimap.h /usr/include/c++/13/set \
+ /usr/include/c++/13/bits/stl_set.h \
+ /usr/include/c++/13/bits/stl_multiset.h \
+ /home/tinhtran/miniconda3/include/gtest/gtest-message.h \
+ /home/tinhtran/miniconda3/include/gtest/internal/gtest-filepath.h \
+ /home/tinhtran/miniconda3/include/gtest/internal/gtest-string.h \
+ /home/tinhtran/miniconda3/include/gtest/internal/gtest-type-util.h \
  /usr/include/c++/13/cxxabi.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/cxxabi_tweaks.h \
- /usr/src/googletest/googletest/include/gtest/internal/custom/gtest-printers.h \
- /usr/src/googletest/googletest/include/gtest/gtest-param-test.h \
+ /home/tinhtran/miniconda3/include/gtest/gtest-death-test.h \
+ /home/tinhtran/miniconda3/include/gtest/internal/gtest-death-test-internal.h \
+ /home/tinhtran/miniconda3/include/gtest/gtest-matchers.h \
+ /home/tinhtran/miniconda3/include/gtest/gtest-printers.h \
+ /home/tinhtran/miniconda3/include/gtest/internal/custom/gtest-printers.h \
+ /home/tinhtran/miniconda3/include/gtest/gtest-param-test.h \
  /usr/include/c++/13/iterator /usr/include/c++/13/bits/stream_iterator.h \
- /usr/src/googletest/googletest/include/gtest/internal/gtest-param-util.h \
+ /home/tinhtran/miniconda3/include/gtest/internal/gtest-param-util.h \
  /usr/include/c++/13/cassert \
- /usr/src/googletest/googletest/include/gtest/gtest-test-part.h \
- /usr/src/googletest/googletest/include/gtest/gtest-typed-test.h \
- /usr/src/googletest/googletest/include/gtest/gtest_pred_impl.h \
- /usr/src/googletest/googletest/include/gtest/gtest_prod.h \
- /usr/src/googletest/googlemock/include/gmock/internal/gmock-pp.h \
- /usr/src/googletest/googlemock/include/gmock/gmock-cardinalities.h \
+ /home/tinhtran/miniconda3/include/gtest/gtest-test-part.h \
+ /home/tinhtran/miniconda3/include/gtest/gtest_prod.h \
+ /home/tinhtran/miniconda3/include/gtest/gtest-typed-test.h \
+ /home/tinhtran/miniconda3/include/gtest/gtest_pred_impl.h \
+ /home/tinhtran/miniconda3/include/gmock/internal/gmock-pp.h \
+ /home/tinhtran/miniconda3/include/gmock/gmock-cardinalities.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h \
  /usr/include/limits.h /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
@@ -317,9 +317,9 @@ tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
- /usr/src/googletest/googlemock/include/gmock/gmock-function-mocker.h \
- /usr/src/googletest/googlemock/include/gmock/gmock-spec-builders.h \
- /usr/src/googletest/googlemock/include/gmock/gmock-matchers.h \
+ /home/tinhtran/miniconda3/include/gmock/gmock-function-mocker.h \
+ /home/tinhtran/miniconda3/include/gmock/gmock-spec-builders.h \
+ /home/tinhtran/miniconda3/include/gmock/gmock-matchers.h \
  /usr/include/c++/13/cmath /usr/include/math.h \
  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
@@ -342,9 +342,9 @@ tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: \
  /usr/include/c++/13/tr1/poly_hermite.tcc \
  /usr/include/c++/13/tr1/poly_laguerre.tcc \
  /usr/include/c++/13/tr1/riemann_zeta.tcc \
- /usr/src/googletest/googlemock/include/gmock/internal/custom/gmock-matchers.h \
- /usr/src/googletest/googlemock/include/gmock/gmock-more-actions.h \
- /usr/src/googletest/googlemock/include/gmock/internal/custom/gmock-generated-actions.h \
- /usr/src/googletest/googlemock/include/gmock/gmock-more-matchers.h \
- /usr/src/googletest/googlemock/include/gmock/gmock-nice-strict.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/mocks/MockSensorHal.h
+ /home/tinhtran/miniconda3/include/gmock/internal/custom/gmock-matchers.h \
+ /home/tinhtran/miniconda3/include/gmock/gmock-more-actions.h \
+ /home/tinhtran/miniconda3/include/gmock/internal/custom/gmock-generated-actions.h \
+ /home/tinhtran/miniconda3/include/gmock/gmock-more-matchers.h \
+ /home/tinhtran/miniconda3/include/gmock/gmock-nice-strict.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/mocks/MockSensorHal.h

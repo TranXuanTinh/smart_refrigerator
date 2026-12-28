@@ -1,5 +1,5 @@
 src/app/CMakeFiles/smart_fridge_hmi.dir/main.cpp.o: \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/app/main.cpp \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/app/main.cpp \
  /usr/include/stdc-predef.h \
  /usr/include/x86_64-linux-gnu/qt5/QtGui/QGuiApplication \
  /usr/include/x86_64-linux-gnu/qt5/QtGui/qguiapplication.h \
@@ -298,16 +298,16 @@ src/app/CMakeFiles/smart_fridge_hmi.dir/main.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/QDebug \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/app/RefrigeratorHsm.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/app/RefrigeratorConfig.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/FaultManager.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/NtcConverter.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/IClock.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/app/RefrigeratorSnapshot.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/HalTypes.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/ActiveObject.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/Event.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/EventQueue.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/app/RefrigeratorHsm.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/app/RefrigeratorConfig.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/FaultManager.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/NtcConverter.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/IClock.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/app/RefrigeratorSnapshot.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/HalTypes.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/ActiveObject.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/Event.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/EventQueue.h \
  /usr/include/c++/13/condition_variable \
  /usr/include/c++/13/bits/std_mutex.h \
  /usr/include/c++/13/bits/unique_lock.h /usr/include/c++/13/deque \
@@ -315,21 +315,21 @@ src/app/CMakeFiles/smart_fridge_hmi.dir/main.cpp.o: \
  /usr/include/c++/13/mutex /usr/include/c++/13/thread \
  /usr/include/c++/13/bits/std_thread.h \
  /usr/include/c++/13/bits/this_thread_sleep.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/TimerService.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/IActuatorHal.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/ISensorHal.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include/fridge/services/ScaledClock.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include/fridge/services/SimulatedRefrigeratorHal.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include/fridge/services/ThermalPlantSimulator.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/DiagnosticsViewModel.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/TimerService.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/IActuatorHal.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/ISensorHal.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/include/fridge/services/ScaledClock.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/include/fridge/services/SimulatedRefrigeratorHal.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/include/fridge/services/ThermalPlantSimulator.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/DiagnosticsViewModel.h \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/QObject \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/QString \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qstring.h \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/QStringList \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qstringlist.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/RefrigeratorViewModel.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/SimulationControlViewModel.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/RefrigeratorViewModel.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/SimulationControlViewModel.h \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/QTimer \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qtimer.h \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qbasictimer.h

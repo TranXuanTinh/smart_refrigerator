@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator
+CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full
+CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full
 
 # Utility rule file for smart_fridge_hmi_autogen.
 
@@ -70,9 +70,9 @@ src/app/CMakeFiles/smart_fridge_hmi_autogen: src/app/smart_fridge_hmi_autogen/ti
 
 src/app/smart_fridge_hmi_autogen/timestamp: /usr/lib/qt5/bin/moc
 src/app/smart_fridge_hmi_autogen/timestamp: src/app/CMakeFiles/smart_fridge_hmi_autogen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target smart_fridge_hmi"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/app && /usr/bin/cmake -E cmake_autogen /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/app/CMakeFiles/smart_fridge_hmi_autogen.dir/AutogenInfo.json ""
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/app && /usr/bin/cmake -E touch /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/app/smart_fridge_hmi_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target smart_fridge_hmi"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/app && /usr/bin/cmake -E cmake_autogen /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/app/CMakeFiles/smart_fridge_hmi_autogen.dir/AutogenInfo.json ""
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/app && /usr/bin/cmake -E touch /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/app/smart_fridge_hmi_autogen/timestamp
 
 smart_fridge_hmi_autogen: src/app/CMakeFiles/smart_fridge_hmi_autogen
 smart_fridge_hmi_autogen: src/app/smart_fridge_hmi_autogen/timestamp
@@ -84,10 +84,10 @@ src/app/CMakeFiles/smart_fridge_hmi_autogen.dir/build: smart_fridge_hmi_autogen
 .PHONY : src/app/CMakeFiles/smart_fridge_hmi_autogen.dir/build
 
 src/app/CMakeFiles/smart_fridge_hmi_autogen.dir/clean:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/app && $(CMAKE_COMMAND) -P CMakeFiles/smart_fridge_hmi_autogen.dir/cmake_clean.cmake
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/app && $(CMAKE_COMMAND) -P CMakeFiles/smart_fridge_hmi_autogen.dir/cmake_clean.cmake
 .PHONY : src/app/CMakeFiles/smart_fridge_hmi_autogen.dir/clean
 
 src/app/CMakeFiles/smart_fridge_hmi_autogen.dir/depend:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/app /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/app /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/app/CMakeFiles/smart_fridge_hmi_autogen.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/app /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/app /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/app/CMakeFiles/smart_fridge_hmi_autogen.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : src/app/CMakeFiles/smart_fridge_hmi_autogen.dir/depend
 

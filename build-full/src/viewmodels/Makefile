@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator
+CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full
+CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -97,14 +97,14 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels//CMakeFiles/progress.marks
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles 0
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels//CMakeFiles/progress.marks
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/clean
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/clean
 .PHONY : clean
 
 # The main clean target
@@ -113,22 +113,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/preinstall
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/preinstall
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/rule:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/rule
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/rule
 .PHONY : src/viewmodels/CMakeFiles/fridge_viewmodels.dir/rule
 
 # Convenience name for target.
@@ -137,12 +137,12 @@ fridge_viewmodels: src/viewmodels/CMakeFiles/fridge_viewmodels.dir/rule
 
 # fast build rule for target.
 fridge_viewmodels/fast:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build
 .PHONY : fridge_viewmodels/fast
 
 # Convenience name for target.
 src/viewmodels/CMakeFiles/fridge_viewmodels_autogen_timestamp_deps.dir/rule:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/CMakeFiles/fridge_viewmodels_autogen_timestamp_deps.dir/rule
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/CMakeFiles/fridge_viewmodels_autogen_timestamp_deps.dir/rule
 .PHONY : src/viewmodels/CMakeFiles/fridge_viewmodels_autogen_timestamp_deps.dir/rule
 
 # Convenience name for target.
@@ -151,12 +151,12 @@ fridge_viewmodels_autogen_timestamp_deps: src/viewmodels/CMakeFiles/fridge_viewm
 
 # fast build rule for target.
 fridge_viewmodels_autogen_timestamp_deps/fast:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels_autogen_timestamp_deps.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels_autogen_timestamp_deps.dir/build
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels_autogen_timestamp_deps.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels_autogen_timestamp_deps.dir/build
 .PHONY : fridge_viewmodels_autogen_timestamp_deps/fast
 
 # Convenience name for target.
 src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/rule:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/rule
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/rule
 .PHONY : src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/rule
 
 # Convenience name for target.
@@ -165,7 +165,7 @@ fridge_viewmodels_autogen: src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.d
 
 # fast build rule for target.
 fridge_viewmodels_autogen/fast:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/build
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/build
 .PHONY : fridge_viewmodels_autogen/fast
 
 DiagnosticsViewModel.o: DiagnosticsViewModel.cpp.o
@@ -173,7 +173,7 @@ DiagnosticsViewModel.o: DiagnosticsViewModel.cpp.o
 
 # target to build an object file
 DiagnosticsViewModel.cpp.o:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o
 .PHONY : DiagnosticsViewModel.cpp.o
 
 DiagnosticsViewModel.i: DiagnosticsViewModel.cpp.i
@@ -181,7 +181,7 @@ DiagnosticsViewModel.i: DiagnosticsViewModel.cpp.i
 
 # target to preprocess a source file
 DiagnosticsViewModel.cpp.i:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.i
 .PHONY : DiagnosticsViewModel.cpp.i
 
 DiagnosticsViewModel.s: DiagnosticsViewModel.cpp.s
@@ -189,7 +189,7 @@ DiagnosticsViewModel.s: DiagnosticsViewModel.cpp.s
 
 # target to generate assembly for a file
 DiagnosticsViewModel.cpp.s:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.s
 .PHONY : DiagnosticsViewModel.cpp.s
 
 RefrigeratorViewModel.o: RefrigeratorViewModel.cpp.o
@@ -197,7 +197,7 @@ RefrigeratorViewModel.o: RefrigeratorViewModel.cpp.o
 
 # target to build an object file
 RefrigeratorViewModel.cpp.o:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o
 .PHONY : RefrigeratorViewModel.cpp.o
 
 RefrigeratorViewModel.i: RefrigeratorViewModel.cpp.i
@@ -205,7 +205,7 @@ RefrigeratorViewModel.i: RefrigeratorViewModel.cpp.i
 
 # target to preprocess a source file
 RefrigeratorViewModel.cpp.i:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.i
 .PHONY : RefrigeratorViewModel.cpp.i
 
 RefrigeratorViewModel.s: RefrigeratorViewModel.cpp.s
@@ -213,7 +213,7 @@ RefrigeratorViewModel.s: RefrigeratorViewModel.cpp.s
 
 # target to generate assembly for a file
 RefrigeratorViewModel.cpp.s:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.s
 .PHONY : RefrigeratorViewModel.cpp.s
 
 SimulationControlViewModel.o: SimulationControlViewModel.cpp.o
@@ -221,7 +221,7 @@ SimulationControlViewModel.o: SimulationControlViewModel.cpp.o
 
 # target to build an object file
 SimulationControlViewModel.cpp.o:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o
 .PHONY : SimulationControlViewModel.cpp.o
 
 SimulationControlViewModel.i: SimulationControlViewModel.cpp.i
@@ -229,7 +229,7 @@ SimulationControlViewModel.i: SimulationControlViewModel.cpp.i
 
 # target to preprocess a source file
 SimulationControlViewModel.cpp.i:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.i
 .PHONY : SimulationControlViewModel.cpp.i
 
 SimulationControlViewModel.s: SimulationControlViewModel.cpp.s
@@ -237,7 +237,7 @@ SimulationControlViewModel.s: SimulationControlViewModel.cpp.s
 
 # target to generate assembly for a file
 SimulationControlViewModel.cpp.s:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.s
 .PHONY : SimulationControlViewModel.cpp.s
 
 fridge_viewmodels_autogen/mocs_compilation.o: fridge_viewmodels_autogen/mocs_compilation.cpp.o
@@ -245,7 +245,7 @@ fridge_viewmodels_autogen/mocs_compilation.o: fridge_viewmodels_autogen/mocs_com
 
 # target to build an object file
 fridge_viewmodels_autogen/mocs_compilation.cpp.o:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o
 .PHONY : fridge_viewmodels_autogen/mocs_compilation.cpp.o
 
 fridge_viewmodels_autogen/mocs_compilation.i: fridge_viewmodels_autogen/mocs_compilation.cpp.i
@@ -253,7 +253,7 @@ fridge_viewmodels_autogen/mocs_compilation.i: fridge_viewmodels_autogen/mocs_com
 
 # target to preprocess a source file
 fridge_viewmodels_autogen/mocs_compilation.cpp.i:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.i
 .PHONY : fridge_viewmodels_autogen/mocs_compilation.cpp.i
 
 fridge_viewmodels_autogen/mocs_compilation.s: fridge_viewmodels_autogen/mocs_compilation.cpp.s
@@ -261,7 +261,7 @@ fridge_viewmodels_autogen/mocs_compilation.s: fridge_viewmodels_autogen/mocs_com
 
 # target to generate assembly for a file
 fridge_viewmodels_autogen/mocs_compilation.cpp.s:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.s
 .PHONY : fridge_viewmodels_autogen/mocs_compilation.cpp.s
 
 # Help Target
@@ -299,6 +299,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

@@ -6,9 +6,7 @@ Rectangle {
     id: root
 
     visible: diagViewModel.hasAnyFault || fridgeViewModel.buzzerOn
-    color: diagViewModel.hasCriticalFault
-           ? Qt.rgba(1.0, 0.24, 0.34, 0.22)
-           : Qt.rgba(1.0, 0.72, 0.0, 0.18)
+    color: diagViewModel.hasCriticalFault ? "#FEF2F2" : "#FFFBEB"
     border.width: 1
     border.color: diagViewModel.hasCriticalFault ? Theme.dangerRed : Theme.warningAmber
     radius: Theme.radiusMd

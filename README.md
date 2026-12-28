@@ -7,7 +7,7 @@ A layered **C++17** embedded appliance controller and **Qt/QML MVVM Simulator** 
 - **Automated Unit Tests (`fridge_core_tests`)**: Headless Google Test & Google Mock suite verifying NTC curves, BSW concurrency, compressor anti-short-cycle interlocks, defrost cycles, door alarms, and `FaultSafeMode`.
 - **MVVM HMI Simulator (`smart_fridge_hmi`)**: Dark-themed QML dashboard adapted from `HMI_QT_Embedded`, targeting **Qt 5.15** (`QtQuick 2.15` / `QtQuick.Controls 2.15`).
 
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for FR/NFR specifications, MCU I/O mapping, and the UML HSM diagram, and [docs/REVIEW_CHECKLIST.md](docs/REVIEW_CHECKLIST.md) for Git workflow and code review guidelines.
+See [docs/RUNNING_GUIDE.md](docs/RUNNING_GUIDE.md) for detailed setup, build, coverage, and troubleshooting instructions, [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for FR/NFR specifications, MCU I/O mapping, and the UML HSM diagram, and [docs/REVIEW_CHECKLIST.md](docs/REVIEW_CHECKLIST.md) for Git workflow and code review guidelines.
 
 ---
 

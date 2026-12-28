@@ -1,7 +1,7 @@
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o: \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/mocs_compilation.cpp \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/mocs_compilation.cpp \
  /usr/include/stdc-predef.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/EWIEGA46WW/moc_DiagnosticsViewModel.cpp \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/EWIEGA46WW/moc_DiagnosticsViewModel.cpp \
  /usr/include/c++/13/memory /usr/include/c++/13/bits/memoryfwd.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -116,12 +116,12 @@ src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_c
  /usr/include/c++/13/backward/auto_ptr.h \
  /usr/include/c++/13/pstl/glue_memory_defs.h \
  /usr/include/c++/13/pstl/execution_defs.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/EWIEGA46WW/../../../../../src/viewmodels/DiagnosticsViewModel.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/app/RefrigeratorSnapshot.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/FaultManager.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/NtcConverter.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/EWIEGA46WW/../../../../../src/viewmodels/DiagnosticsViewModel.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/app/RefrigeratorSnapshot.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/FaultManager.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/NtcConverter.h \
  /usr/include/c++/13/cstdint \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/IClock.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/IClock.h \
  /usr/include/c++/13/chrono /usr/include/c++/13/bits/chrono.h \
  /usr/include/c++/13/ratio /usr/include/c++/13/limits \
  /usr/include/c++/13/ctime /usr/include/c++/13/bits/parse_numbers.h \
@@ -133,7 +133,7 @@ src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_c
  /usr/include/c++/13/bits/vector.tcc \
  /usr/include/c++/13/bits/memory_resource.h /usr/include/c++/13/cstddef \
  /usr/include/c++/13/bits/uses_allocator_args.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/HalTypes.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/HalTypes.h \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/QObject \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h \
@@ -256,13 +256,13 @@ src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_c
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qstring.h \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/QStringList \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qstringlist.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/EWIEGA46WW/moc_RefrigeratorViewModel.cpp \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/EWIEGA46WW/../../../../../src/viewmodels/RefrigeratorViewModel.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/app/RefrigeratorHsm.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/app/RefrigeratorConfig.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/ActiveObject.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/Event.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/EventQueue.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/EWIEGA46WW/moc_RefrigeratorViewModel.cpp \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/EWIEGA46WW/../../../../../src/viewmodels/RefrigeratorViewModel.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/app/RefrigeratorHsm.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/app/RefrigeratorConfig.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/ActiveObject.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/Event.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/EventQueue.h \
  /usr/include/c++/13/condition_variable \
  /usr/include/c++/13/bits/std_mutex.h \
  /usr/include/c++/13/bits/unique_lock.h /usr/include/c++/13/deque \
@@ -270,13 +270,13 @@ src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_c
  /usr/include/c++/13/mutex /usr/include/c++/13/thread \
  /usr/include/c++/13/bits/std_thread.h \
  /usr/include/c++/13/bits/this_thread_sleep.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/TimerService.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/IActuatorHal.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/ISensorHal.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/EWIEGA46WW/moc_SimulationControlViewModel.cpp \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/EWIEGA46WW/../../../../../src/viewmodels/SimulationControlViewModel.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include/fridge/services/ScaledClock.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include/fridge/services/ThermalPlantSimulator.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/TimerService.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/IActuatorHal.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/ISensorHal.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/EWIEGA46WW/moc_SimulationControlViewModel.cpp \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/EWIEGA46WW/../../../../../src/viewmodels/SimulationControlViewModel.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/include/fridge/services/ScaledClock.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/include/fridge/services/ThermalPlantSimulator.h \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/QTimer \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qtimer.h \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qbasictimer.h \

@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator
+CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full
+CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full
 
 # Include any dependencies generated for this target.
 include src/services/CMakeFiles/fridge_services.dir/depend.make
@@ -70,46 +70,46 @@ include src/services/CMakeFiles/fridge_services.dir/progress.make
 include src/services/CMakeFiles/fridge_services.dir/flags.make
 
 src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o: src/services/CMakeFiles/fridge_services.dir/flags.make
-src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ScaledClock.cpp
+src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/ScaledClock.cpp
 src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o: src/services/CMakeFiles/fridge_services.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o -MF CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o.d -o CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ScaledClock.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o -MF CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o.d -o CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/ScaledClock.cpp
 
 src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.i"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ScaledClock.cpp > CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/ScaledClock.cpp > CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.i
 
 src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.s"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ScaledClock.cpp -o CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/ScaledClock.cpp -o CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.s
 
 src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o: src/services/CMakeFiles/fridge_services.dir/flags.make
-src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ThermalPlantSimulator.cpp
+src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/ThermalPlantSimulator.cpp
 src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o: src/services/CMakeFiles/fridge_services.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o -MF CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o.d -o CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ThermalPlantSimulator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o -MF CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o.d -o CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/ThermalPlantSimulator.cpp
 
 src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.i"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ThermalPlantSimulator.cpp > CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/ThermalPlantSimulator.cpp > CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.i
 
 src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.s"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ThermalPlantSimulator.cpp -o CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/ThermalPlantSimulator.cpp -o CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.s
 
 src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o: src/services/CMakeFiles/fridge_services.dir/flags.make
-src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/SimulatedRefrigeratorHal.cpp
+src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/SimulatedRefrigeratorHal.cpp
 src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o: src/services/CMakeFiles/fridge_services.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o -MF CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o.d -o CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/SimulatedRefrigeratorHal.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o -MF CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o.d -o CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/SimulatedRefrigeratorHal.cpp
 
 src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.i"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/SimulatedRefrigeratorHal.cpp > CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/SimulatedRefrigeratorHal.cpp > CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.i
 
 src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.s"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/SimulatedRefrigeratorHal.cpp -o CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/SimulatedRefrigeratorHal.cpp -o CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.s
 
 # Object files for target fridge_services
 fridge_services_OBJECTS = \
@@ -125,19 +125,19 @@ src/services/libfridge_services.a: src/services/CMakeFiles/fridge_services.dir/s
 src/services/libfridge_services.a: src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o
 src/services/libfridge_services.a: src/services/CMakeFiles/fridge_services.dir/build.make
 src/services/libfridge_services.a: src/services/CMakeFiles/fridge_services.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX static library libfridge_services.a"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services && $(CMAKE_COMMAND) -P CMakeFiles/fridge_services.dir/cmake_clean_target.cmake
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/fridge_services.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX static library libfridge_services.a"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services && $(CMAKE_COMMAND) -P CMakeFiles/fridge_services.dir/cmake_clean_target.cmake
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/fridge_services.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 src/services/CMakeFiles/fridge_services.dir/build: src/services/libfridge_services.a
 .PHONY : src/services/CMakeFiles/fridge_services.dir/build
 
 src/services/CMakeFiles/fridge_services.dir/clean:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services && $(CMAKE_COMMAND) -P CMakeFiles/fridge_services.dir/cmake_clean.cmake
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services && $(CMAKE_COMMAND) -P CMakeFiles/fridge_services.dir/cmake_clean.cmake
 .PHONY : src/services/CMakeFiles/fridge_services.dir/clean
 
 src/services/CMakeFiles/fridge_services.dir/depend:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services/CMakeFiles/fridge_services.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services/CMakeFiles/fridge_services.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : src/services/CMakeFiles/fridge_services.dir/depend
 

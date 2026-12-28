@@ -1,8 +1,8 @@
 src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o: \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/SimulatedRefrigeratorHal.cpp \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/SimulatedRefrigeratorHal.cpp \
  /usr/include/stdc-predef.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include/fridge/services/SimulatedRefrigeratorHal.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/bsw/NtcConverter.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/include/fridge/services/SimulatedRefrigeratorHal.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/bsw/NtcConverter.h \
  /usr/include/c++/13/cstdint \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -24,10 +24,10 @@ src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o: 
  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/IActuatorHal.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/ISensorHal.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/HalTypes.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include/fridge/services/ThermalPlantSimulator.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/IActuatorHal.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/ISensorHal.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/HalTypes.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/include/fridge/services/ThermalPlantSimulator.h \
  /usr/include/c++/13/array /usr/include/c++/13/compare \
  /usr/include/c++/13/initializer_list /usr/include/c++/13/type_traits \
  /usr/include/c++/13/bits/functexcept.h \

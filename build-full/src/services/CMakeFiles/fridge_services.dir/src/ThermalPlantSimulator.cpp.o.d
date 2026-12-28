@@ -1,8 +1,8 @@
 src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o: \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/src/ThermalPlantSimulator.cpp \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/src/ThermalPlantSimulator.cpp \
  /usr/include/stdc-predef.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/services/include/fridge/services/ThermalPlantSimulator.h \
- /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core/include/fridge/hal/HalTypes.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/services/include/fridge/services/ThermalPlantSimulator.h \
+ /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core/include/fridge/hal/HalTypes.h \
  /usr/include/c++/13/cstdint \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \

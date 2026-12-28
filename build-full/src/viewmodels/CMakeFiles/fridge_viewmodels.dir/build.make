@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator
+CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full
+CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full
 
 # Include any dependencies generated for this target.
 include src/viewmodels/CMakeFiles/fridge_viewmodels.dir/depend.make
@@ -72,58 +72,58 @@ include src/viewmodels/CMakeFiles/fridge_viewmodels.dir/flags.make
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o: src/viewmodels/CMakeFiles/fridge_viewmodels.dir/flags.make
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o: src/viewmodels/fridge_viewmodels_autogen/mocs_compilation.cpp
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o: src/viewmodels/CMakeFiles/fridge_viewmodels.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o -MF CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/mocs_compilation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o -MF CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/mocs_compilation.cpp
 
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.i"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/mocs_compilation.cpp > CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/mocs_compilation.cpp > CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.i
 
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.s"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/mocs_compilation.cpp -o CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/mocs_compilation.cpp -o CMakeFiles/fridge_viewmodels.dir/fridge_viewmodels_autogen/mocs_compilation.cpp.s
 
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o: src/viewmodels/CMakeFiles/fridge_viewmodels.dir/flags.make
-src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/RefrigeratorViewModel.cpp
+src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/RefrigeratorViewModel.cpp
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o: src/viewmodels/CMakeFiles/fridge_viewmodels.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o -MF CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o.d -o CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/RefrigeratorViewModel.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o -MF CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o.d -o CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/RefrigeratorViewModel.cpp
 
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.i"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/RefrigeratorViewModel.cpp > CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/RefrigeratorViewModel.cpp > CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.i
 
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.s"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/RefrigeratorViewModel.cpp -o CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/RefrigeratorViewModel.cpp -o CMakeFiles/fridge_viewmodels.dir/RefrigeratorViewModel.cpp.s
 
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o: src/viewmodels/CMakeFiles/fridge_viewmodels.dir/flags.make
-src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/SimulationControlViewModel.cpp
+src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/SimulationControlViewModel.cpp
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o: src/viewmodels/CMakeFiles/fridge_viewmodels.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o -MF CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o.d -o CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/SimulationControlViewModel.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o -MF CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o.d -o CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/SimulationControlViewModel.cpp
 
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.i"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/SimulationControlViewModel.cpp > CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/SimulationControlViewModel.cpp > CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.i
 
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.s"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/SimulationControlViewModel.cpp -o CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/SimulationControlViewModel.cpp -o CMakeFiles/fridge_viewmodels.dir/SimulationControlViewModel.cpp.s
 
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o: src/viewmodels/CMakeFiles/fridge_viewmodels.dir/flags.make
-src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/DiagnosticsViewModel.cpp
+src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/DiagnosticsViewModel.cpp
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o: src/viewmodels/CMakeFiles/fridge_viewmodels.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o -MF CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o.d -o CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/DiagnosticsViewModel.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o -MF CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o.d -o CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/DiagnosticsViewModel.cpp
 
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.i"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/DiagnosticsViewModel.cpp > CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/DiagnosticsViewModel.cpp > CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.i
 
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.s"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels/DiagnosticsViewModel.cpp -o CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels/DiagnosticsViewModel.cpp -o CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.s
 
 # Object files for target fridge_viewmodels
 fridge_viewmodels_OBJECTS = \
@@ -141,19 +141,19 @@ src/viewmodels/libfridge_viewmodels.a: src/viewmodels/CMakeFiles/fridge_viewmode
 src/viewmodels/libfridge_viewmodels.a: src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DiagnosticsViewModel.cpp.o
 src/viewmodels/libfridge_viewmodels.a: src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build.make
 src/viewmodels/libfridge_viewmodels.a: src/viewmodels/CMakeFiles/fridge_viewmodels.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX static library libfridge_viewmodels.a"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && $(CMAKE_COMMAND) -P CMakeFiles/fridge_viewmodels.dir/cmake_clean_target.cmake
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/fridge_viewmodels.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX static library libfridge_viewmodels.a"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && $(CMAKE_COMMAND) -P CMakeFiles/fridge_viewmodels.dir/cmake_clean_target.cmake
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/fridge_viewmodels.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build: src/viewmodels/libfridge_viewmodels.a
 .PHONY : src/viewmodels/CMakeFiles/fridge_viewmodels.dir/build
 
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/clean:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && $(CMAKE_COMMAND) -P CMakeFiles/fridge_viewmodels.dir/cmake_clean.cmake
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && $(CMAKE_COMMAND) -P CMakeFiles/fridge_viewmodels.dir/cmake_clean.cmake
 .PHONY : src/viewmodels/CMakeFiles/fridge_viewmodels.dir/clean
 
 src/viewmodels/CMakeFiles/fridge_viewmodels.dir/depend:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/CMakeFiles/fridge_viewmodels.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : src/viewmodels/CMakeFiles/fridge_viewmodels.dir/depend
 

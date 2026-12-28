@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator
+CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full
+CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full
 
 # Utility rule file for fridge_viewmodels_autogen.
 
@@ -70,9 +70,9 @@ src/viewmodels/CMakeFiles/fridge_viewmodels_autogen: src/viewmodels/fridge_viewm
 
 src/viewmodels/fridge_viewmodels_autogen/timestamp: /usr/lib/qt5/bin/moc
 src/viewmodels/fridge_viewmodels_autogen/timestamp: src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target fridge_viewmodels"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/cmake -E cmake_autogen /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/AutogenInfo.json ""
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && /usr/bin/cmake -E touch /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target fridge_viewmodels"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/cmake -E cmake_autogen /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/AutogenInfo.json ""
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && /usr/bin/cmake -E touch /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/fridge_viewmodels_autogen/timestamp
 
 fridge_viewmodels_autogen: src/viewmodels/CMakeFiles/fridge_viewmodels_autogen
 fridge_viewmodels_autogen: src/viewmodels/fridge_viewmodels_autogen/timestamp
@@ -84,10 +84,10 @@ src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/build: fridge_viewmodels
 .PHONY : src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/build
 
 src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/clean:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels && $(CMAKE_COMMAND) -P CMakeFiles/fridge_viewmodels_autogen.dir/cmake_clean.cmake
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels && $(CMAKE_COMMAND) -P CMakeFiles/fridge_viewmodels_autogen.dir/cmake_clean.cmake
 .PHONY : src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/clean
 
 src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/depend:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/viewmodels /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/viewmodels /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : src/viewmodels/CMakeFiles/fridge_viewmodels_autogen.dir/depend
 

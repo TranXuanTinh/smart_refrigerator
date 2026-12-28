@@ -30,15 +30,15 @@ QString RefrigeratorViewModel::hsmState() const {
 
 QString RefrigeratorViewModel::hsmStateColor() const {
     switch (snapshot_.hsmState) {
-        case app::HsmState::NormalCooling:  return QStringLiteral("#00D4FF");
-        case app::HsmState::EcoMode:        return QStringLiteral("#00E676");
-        case app::HsmState::SuperFreeze:    return QStringLiteral("#B388FF");
-        case app::HsmState::DefrostHeating: return QStringLiteral("#FFB800");
-        case app::HsmState::DefrostDrip:    return QStringLiteral("#FFD54F");
+        case app::HsmState::NormalCooling:  return QStringLiteral("#0284C7");
+        case app::HsmState::EcoMode:        return QStringLiteral("#059669");
+        case app::HsmState::SuperFreeze:    return QStringLiteral("#7C3AED");
+        case app::HsmState::DefrostHeating: return QStringLiteral("#D97706");
+        case app::HsmState::DefrostDrip:    return QStringLiteral("#B45309");
         case app::HsmState::FaultSafeOff:
-        case app::HsmState::FaultSafeOn:    return QStringLiteral("#FF3D57");
+        case app::HsmState::FaultSafeOn:    return QStringLiteral("#DC2626");
     }
-    return QStringLiteral("#8899B4");
+    return QStringLiteral("#475569");
 }
 
 QString RefrigeratorViewModel::activeModeKey() const {

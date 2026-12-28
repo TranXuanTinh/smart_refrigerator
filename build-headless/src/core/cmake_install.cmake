@@ -1,4 +1,4 @@
-# Install script for directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/src/core
+# Install script for directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/src/core
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

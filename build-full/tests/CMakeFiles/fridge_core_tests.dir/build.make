@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator
+CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full
+CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full
 
 # Include any dependencies generated for this target.
 include tests/CMakeFiles/fridge_core_tests.dir/depend.make
@@ -70,60 +70,60 @@ include tests/CMakeFiles/fridge_core_tests.dir/progress.make
 include tests/CMakeFiles/fridge_core_tests.dir/flags.make
 
 tests/CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o: tests/CMakeFiles/fridge_core_tests.dir/flags.make
-tests/CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_ntc_converter.cpp
+tests/CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_ntc_converter.cpp
 tests/CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o: tests/CMakeFiles/fridge_core_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object tests/CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o -MF CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o.d -o CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_ntc_converter.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object tests/CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o -MF CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o.d -o CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_ntc_converter.cpp
 
 tests/CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.i"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_ntc_converter.cpp > CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_ntc_converter.cpp > CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.i
 
 tests/CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.s"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_ntc_converter.cpp -o CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_ntc_converter.cpp -o CMakeFiles/fridge_core_tests.dir/test_ntc_converter.cpp.s
 
 tests/CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o: tests/CMakeFiles/fridge_core_tests.dir/flags.make
-tests/CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_event_queue_and_timers.cpp
+tests/CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_event_queue_and_timers.cpp
 tests/CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o: tests/CMakeFiles/fridge_core_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object tests/CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o -MF CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o.d -o CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_event_queue_and_timers.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object tests/CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o -MF CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o.d -o CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_event_queue_and_timers.cpp
 
 tests/CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.i"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_event_queue_and_timers.cpp > CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_event_queue_and_timers.cpp > CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.i
 
 tests/CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.s"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_event_queue_and_timers.cpp -o CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_event_queue_and_timers.cpp -o CMakeFiles/fridge_core_tests.dir/test_event_queue_and_timers.cpp.s
 
 tests/CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o: tests/CMakeFiles/fridge_core_tests.dir/flags.make
-tests/CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_fault_manager.cpp
+tests/CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_fault_manager.cpp
 tests/CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o: tests/CMakeFiles/fridge_core_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object tests/CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o -MF CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o.d -o CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_fault_manager.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object tests/CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o -MF CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o.d -o CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_fault_manager.cpp
 
 tests/CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.i"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_fault_manager.cpp > CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_fault_manager.cpp > CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.i
 
 tests/CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.s"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_fault_manager.cpp -o CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_fault_manager.cpp -o CMakeFiles/fridge_core_tests.dir/test_fault_manager.cpp.s
 
 tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: tests/CMakeFiles/fridge_core_tests.dir/flags.make
-tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_refrigerator_hsm.cpp
+tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_refrigerator_hsm.cpp
 tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o: tests/CMakeFiles/fridge_core_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o -MF CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o.d -o CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_refrigerator_hsm.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o -MF CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o.d -o CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.o -c /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_refrigerator_hsm.cpp
 
 tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.i"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_refrigerator_hsm.cpp > CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_refrigerator_hsm.cpp > CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.i
 
 tests/CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.s"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests/test_refrigerator_hsm.cpp -o CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests/test_refrigerator_hsm.cpp -o CMakeFiles/fridge_core_tests.dir/test_refrigerator_hsm.cpp.s
 
 # Object files for target fridge_core_tests
 fridge_core_tests_OBJECTS = \
@@ -142,24 +142,24 @@ tests/fridge_core_tests: tests/CMakeFiles/fridge_core_tests.dir/test_refrigerato
 tests/fridge_core_tests: tests/CMakeFiles/fridge_core_tests.dir/build.make
 tests/fridge_core_tests: src/core/libfridge_core.a
 tests/fridge_core_tests: src/services/libfridge_services.a
-tests/fridge_core_tests: lib/libgmock_main.a
+tests/fridge_core_tests: /home/tinhtran/miniconda3/lib/libgmock_main.so.1.11.0
 tests/fridge_core_tests: src/core/libfridge_core.a
-tests/fridge_core_tests: lib/libgmock.a
-tests/fridge_core_tests: lib/libgtest.a
+tests/fridge_core_tests: /home/tinhtran/miniconda3/lib/libgmock.so.1.11.0
+tests/fridge_core_tests: /home/tinhtran/miniconda3/lib/libgtest.so.1.11.0
 tests/fridge_core_tests: tests/CMakeFiles/fridge_core_tests.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable fridge_core_tests"
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/fridge_core_tests.dir/link.txt --verbose=$(VERBOSE)
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && /usr/bin/cmake -D TEST_TARGET=fridge_core_tests -D TEST_EXECUTABLE=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests/fridge_core_tests -D TEST_EXECUTOR= -D TEST_WORKING_DIR=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=fridge_core_tests_TESTS -D CTEST_FILE=/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests/fridge_core_tests[1]_tests.cmake -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_XML_OUTPUT_DIR= -P /usr/share/cmake-3.28/Modules/GoogleTestAddTests.cmake
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable fridge_core_tests"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/fridge_core_tests.dir/link.txt --verbose=$(VERBOSE)
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && /usr/bin/cmake -D TEST_TARGET=fridge_core_tests -D TEST_EXECUTABLE=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests/fridge_core_tests -D TEST_EXECUTOR= -D TEST_WORKING_DIR=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=fridge_core_tests_TESTS -D CTEST_FILE=/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests/fridge_core_tests[1]_tests.cmake -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_XML_OUTPUT_DIR= -P /usr/share/cmake-3.28/Modules/GoogleTestAddTests.cmake
 
 # Rule to build all files generated by this target.
 tests/CMakeFiles/fridge_core_tests.dir/build: tests/fridge_core_tests
 .PHONY : tests/CMakeFiles/fridge_core_tests.dir/build
 
 tests/CMakeFiles/fridge_core_tests.dir/clean:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests && $(CMAKE_COMMAND) -P CMakeFiles/fridge_core_tests.dir/cmake_clean.cmake
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests && $(CMAKE_COMMAND) -P CMakeFiles/fridge_core_tests.dir/cmake_clean.cmake
 .PHONY : tests/CMakeFiles/fridge_core_tests.dir/clean
 
 tests/CMakeFiles/fridge_core_tests.dir/depend:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/tests /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests/CMakeFiles/fridge_core_tests.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/tests /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests/CMakeFiles/fridge_core_tests.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : tests/CMakeFiles/fridge_core_tests.dir/depend
 

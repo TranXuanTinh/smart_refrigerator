@@ -1,5 +1,5 @@
-if(EXISTS "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests[1]_tests.cmake")
-  include("/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-headless/tests/fridge_core_tests[1]_tests.cmake")
+if(EXISTS "/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-headless/tests/fridge_core_tests[1]_tests.cmake")
+  include("/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-headless/tests/fridge_core_tests[1]_tests.cmake")
 else()
   add_test(fridge_core_tests_NOT_BUILT fridge_core_tests_NOT_BUILT)
 endif()

@@ -58,8 +58,8 @@ Window {
                 height: 36
                 width: stateText.width + Theme.spacingLg * 2
                 radius: Theme.radiusFull
-                color: Qt.rgba(0, 0, 0, 0.35)
-                border.width: 1
+                color: Theme.surface
+                border.width: 1.5
                 border.color: fridgeViewModel.hsmStateColor
 
                 Text {

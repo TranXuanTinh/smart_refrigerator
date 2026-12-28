@@ -1,4 +1,4 @@
-# Install script for directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator
+# Install script for directory: /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -44,27 +44,27 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/core/cmake_install.cmake")
+  include("/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/core/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services/cmake_install.cmake")
+  include("/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/viewmodels/cmake_install.cmake")
+  include("/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/viewmodels/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/app/cmake_install.cmake")
+  include("/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/app/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/tests/cmake_install.cmake")
+  include("/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/tests/cmake_install.cmake")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -75,5 +75,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

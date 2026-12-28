@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator
+CMAKE_SOURCE_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full
+CMAKE_BINARY_DIR = /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -97,14 +97,14 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/src/services//CMakeFiles/progress.marks
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/services/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full/CMakeFiles 0
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/src/services//CMakeFiles/progress.marks
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/services/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/services/clean
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/services/clean
 .PHONY : clean
 
 # The main clean target
@@ -113,22 +113,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/services/preinstall
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/services/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/services/preinstall
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/services/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 src/services/CMakeFiles/fridge_services.dir/rule:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/services/CMakeFiles/fridge_services.dir/rule
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/services/CMakeFiles/fridge_services.dir/rule
 .PHONY : src/services/CMakeFiles/fridge_services.dir/rule
 
 # Convenience name for target.
@@ -137,7 +137,7 @@ fridge_services: src/services/CMakeFiles/fridge_services.dir/rule
 
 # fast build rule for target.
 fridge_services/fast:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/build
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/build
 .PHONY : fridge_services/fast
 
 src/ScaledClock.o: src/ScaledClock.cpp.o
@@ -145,7 +145,7 @@ src/ScaledClock.o: src/ScaledClock.cpp.o
 
 # target to build an object file
 src/ScaledClock.cpp.o:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.o
 .PHONY : src/ScaledClock.cpp.o
 
 src/ScaledClock.i: src/ScaledClock.cpp.i
@@ -153,7 +153,7 @@ src/ScaledClock.i: src/ScaledClock.cpp.i
 
 # target to preprocess a source file
 src/ScaledClock.cpp.i:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.i
 .PHONY : src/ScaledClock.cpp.i
 
 src/ScaledClock.s: src/ScaledClock.cpp.s
@@ -161,7 +161,7 @@ src/ScaledClock.s: src/ScaledClock.cpp.s
 
 # target to generate assembly for a file
 src/ScaledClock.cpp.s:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/ScaledClock.cpp.s
 .PHONY : src/ScaledClock.cpp.s
 
 src/SimulatedRefrigeratorHal.o: src/SimulatedRefrigeratorHal.cpp.o
@@ -169,7 +169,7 @@ src/SimulatedRefrigeratorHal.o: src/SimulatedRefrigeratorHal.cpp.o
 
 # target to build an object file
 src/SimulatedRefrigeratorHal.cpp.o:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.o
 .PHONY : src/SimulatedRefrigeratorHal.cpp.o
 
 src/SimulatedRefrigeratorHal.i: src/SimulatedRefrigeratorHal.cpp.i
@@ -177,7 +177,7 @@ src/SimulatedRefrigeratorHal.i: src/SimulatedRefrigeratorHal.cpp.i
 
 # target to preprocess a source file
 src/SimulatedRefrigeratorHal.cpp.i:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.i
 .PHONY : src/SimulatedRefrigeratorHal.cpp.i
 
 src/SimulatedRefrigeratorHal.s: src/SimulatedRefrigeratorHal.cpp.s
@@ -185,7 +185,7 @@ src/SimulatedRefrigeratorHal.s: src/SimulatedRefrigeratorHal.cpp.s
 
 # target to generate assembly for a file
 src/SimulatedRefrigeratorHal.cpp.s:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/SimulatedRefrigeratorHal.cpp.s
 .PHONY : src/SimulatedRefrigeratorHal.cpp.s
 
 src/ThermalPlantSimulator.o: src/ThermalPlantSimulator.cpp.o
@@ -193,7 +193,7 @@ src/ThermalPlantSimulator.o: src/ThermalPlantSimulator.cpp.o
 
 # target to build an object file
 src/ThermalPlantSimulator.cpp.o:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.o
 .PHONY : src/ThermalPlantSimulator.cpp.o
 
 src/ThermalPlantSimulator.i: src/ThermalPlantSimulator.cpp.i
@@ -201,7 +201,7 @@ src/ThermalPlantSimulator.i: src/ThermalPlantSimulator.cpp.i
 
 # target to preprocess a source file
 src/ThermalPlantSimulator.cpp.i:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.i
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.i
 .PHONY : src/ThermalPlantSimulator.cpp.i
 
 src/ThermalPlantSimulator.s: src/ThermalPlantSimulator.cpp.s
@@ -209,7 +209,7 @@ src/ThermalPlantSimulator.s: src/ThermalPlantSimulator.cpp.s
 
 # target to generate assembly for a file
 src/ThermalPlantSimulator.cpp.s:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.s
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(MAKE) $(MAKESILENT) -f src/services/CMakeFiles/fridge_services.dir/build.make src/services/CMakeFiles/fridge_services.dir/src/ThermalPlantSimulator.cpp.s
 .PHONY : src/ThermalPlantSimulator.cpp.s
 
 # Help Target
@@ -242,6 +242,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/HMI_QT_Embedded/smart_refrigerator/build-full && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /media/tinhtran/01D85BC599D1D460/FreeLancer/smart_refrigerator/build-full && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 
